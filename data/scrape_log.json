@@ -1,0 +1,11 @@
+{
+  "scraped_at": "2026-12-12",
+  "method": "Playwright MCP (browser_navigate, browser_run_code: tick IPTA=UITM + Peringkat=Diploma, click 'Cari', then click every 'Syarat' button page-by-page and read the Syarat Am / Syarat Khas tabs)",
+  "total_listed": 81,
+  "pages": 9,
+  "total_saved": 81,
+  "skipped": [],
+  "retried": [
+    {"code": "UE4343004", "reason": "First pass: Syarat button click timed out because a previously opened modal was still covering the page. Retried individually and captured successfully."}
+  ]
+}

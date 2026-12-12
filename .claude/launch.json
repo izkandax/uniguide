@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "uniguide",
+      "runtimeExecutable": "C:\\Users\\Iska\\AppData\\Local\\Python\\pythoncore-3.15-64\\python.exe",
+      "runtimeArgs": ["app.py"],
+      "port": 5000
+    }
+  ]
+}

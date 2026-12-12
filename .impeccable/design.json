@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T12:00:00Z",
+  "title": "Design System: UniGuide",
+  "extensions": {
+    "colorMeta": {
+      "white": { "role": "neutral", "displayName": "White", "canonical": "#FFFFFF" },
+      "mist": { "role": "neutral", "displayName": "Mist", "canonical": "#F5F5F7" },
+      "hair": { "role": "neutral", "displayName": "Hair", "canonical": "#E8E8ED" },
+      "line": { "role": "neutral", "displayName": "Line", "canonical": "#D2D2D7" },
+      "line-hover": { "role": "neutral", "displayName": "Line Hover", "canonical": "#86868B" },
+      "ink": { "role": "neutral", "displayName": "Ink", "canonical": "#1D1D1F", "tonalRamp": ["#000000", "#1D1D1F", "#424245", "#6E6E73", "#86868B", "#A1A1A6", "#D2D2D7", "#F5F5F7"] },
+      "ink-2": { "role": "neutral", "displayName": "Ink 2", "canonical": "#6E6E73" },
+      "night": { "role": "neutral", "displayName": "Night", "canonical": "#000000" },
+      "on-night": { "role": "neutral", "displayName": "On Night", "canonical": "#F5F5F7" },
+      "on-night-2": { "role": "neutral", "displayName": "On Night 2", "canonical": "#A1A1A6" },
+      "action": { "role": "primary", "displayName": "Cobalt", "canonical": "#2747E6", "tonalRamp": ["#0C1A5C", "#14288F", "#1C36C4", "#2747E6", "#5A74F0", "#8EA2FF", "#CCD5FF", "#EEF1FE"] },
+      "action-press": { "role": "primary", "displayName": "Deep Cobalt", "canonical": "#1C36C4" },
+      "action-ink": { "role": "primary", "displayName": "Cobalt Ink", "canonical": "#2340D6" },
+      "action-soft": { "role": "primary", "displayName": "Cobalt Wash", "canonical": "#EEF1FE" },
+      "action-night": { "role": "primary", "displayName": "Cobalt Night", "canonical": "#8EA2FF" },
+      "ok": { "role": "state", "displayName": "Qualify Green", "canonical": "#1A7A43" },
+      "ok-soft": { "role": "state", "displayName": "Qualify Wash", "canonical": "#E7F5EC" },
+      "near": { "role": "state", "displayName": "Near Amber", "canonical": "#8A5300" },
+      "near-soft": { "role": "state", "displayName": "Near Wash", "canonical": "#FFF3DC" },
+      "near-line": { "role": "state", "displayName": "Near Line", "canonical": "#E0A63A" },
+      "no": { "role": "state", "displayName": "Not-yet Red", "canonical": "#B3261E" },
+      "no-soft": { "role": "state", "displayName": "Not-yet Wash", "canonical": "#FDECEA" },
+      "info": { "role": "state", "displayName": "Info Slate", "canonical": "#3A4A5C" },
+      "info-soft": { "role": "state", "displayName": "Info Wash", "canonical": "#EEF2F6" },
+      "good": { "role": "state", "displayName": "Good Chance Green", "canonical": "#1A7A43" },
+      "good-soft": { "role": "state", "displayName": "Good Chance Wash", "canonical": "#E7F5EC" },
+      "comp": { "role": "state", "displayName": "Competitive Blue", "canonical": "#0F65A8" },
+      "comp-soft": { "role": "state", "displayName": "Competitive Wash", "canonical": "#E4F0FA" },
+      "reach": { "role": "state", "displayName": "Reach Violet", "canonical": "#8A3DB8" },
+      "reach-soft": { "role": "state", "displayName": "Reach Wash", "canonical": "#F4EAFB" }
+    },
+    "typographyMeta": {
+      "hero": { "displayName": "Hero", "purpose": "The Welcome question only." },
+      "display": { "displayName": "Display", "purpose": "Band headlines and the results summary." },
+      "step-title": { "displayName": "Step title", "purpose": "Configurator step headings." },
+      "section": { "displayName": "Section", "purpose": "Block heads, tier heads, band columns." },
+      "card-title": { "displayName": "Card title", "purpose": "Program names on tiles." },
+      "lede": { "displayName": "Lede", "purpose": "Purpose lines and band ledes." },
+      "body": { "displayName": "Body", "purpose": "Running text; tabular numerals only on figures." },
+      "button": { "displayName": "Button", "purpose": "Pill button labels." },
+      "label": { "displayName": "Label", "purpose": "Step statuses, toolbar labels, scale labels." }
+    },
+    "shadows": [
+      { "name": "shadow-float", "value": "0 1px 2px rgba(0,0,0,.04), 0 30px 60px -30px rgba(29,29,31,.35)", "purpose": "Toast." },
+      { "name": "shadow-hover", "value": "0 2px 6px rgba(0,0,0,.04), 0 18px 40px -22px rgba(29,29,31,.28)", "purpose": "Program tiles on hover." },
+      { "name": "tab-selected", "value": "0 1px 3px rgba(0,0,0,.1), 0 1px 1px rgba(0,0,0,.04)", "purpose": "Selected segmented tab." }
+    ],
+    "gradients": [
+      { "name": "night-glow", "value": "radial-gradient(rgba(39,71,230,.38) to transparent) over #000", "purpose": "Dark bands and the results summary." }
+    ],
+    "motion": [
+      { "name": "ease", "value": "cubic-bezier(.16, 1, .3, 1)", "purpose": "All transitions." },
+      { "name": "tile-rise", "value": "rise .6s, delay i * 35ms (i capped at 8)", "purpose": "Program tiles enter from 14px below." },
+      { "name": "tile-hover", "value": "translateY(-2px) + shadow-hover, .35s", "purpose": "Program tile hover." },
+      { "name": "press", "value": "scale(.97)", "purpose": "Primary button press." },
+      { "name": "reduced-motion", "value": "@media (prefers-reduced-motion: reduce): animations and transitions off, scroll-behavior auto", "purpose": "Respect user preference." }
+    ],
+    "breakpoints": [
+      { "name": "compact-rail", "value": "1180px", "purpose": "Rail narrows to 260px; tier columns stack." },
+      { "name": "narrow", "value": "899px", "purpose": "Rail stacks above the stage as a 3x2 grid; tiles two-up." },
+      { "name": "content", "value": "1080px", "purpose": "Band and results column width; configurator column 980px." }
+    ],
+    "focus": { "value": "outline: 2px solid #2747E6; outline-offset: 3px", "purpose": "All focusable elements." },
+    "icons": { "source": "templates/index.html inline <symbol> set", "viewBox": "0 0 24 24", "size": "20px", "strokeWidth": 2, "caps": "round", "rasters": "none shipped; no raster provenance required" },
+    "fonts": { "display": "Inter Tight (variable, self-hosted)", "text": "Inter (variable, self-hosted)", "files": "static/fonts/inter-tight-latin*.woff2, static/fonts/inter-latin*.woff2" }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Cobalt pill with a trailing arrow: Start, Continue, Show my diplomas.",
+      "html": "<button class=\"ds-primary\">Show my diplomas<svg viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></button>",
+      "css": ".ds-primary { min-height: 50px; padding: 0 28px; border: 0; border-radius: 999px; background: #2747E6; color: #fff; font: 500 17px/1 Inter, system-ui, sans-serif; display: inline-flex; align-items: center; gap: 8px; cursor: pointer; transition: background .2s, transform .3s cubic-bezier(.16,1,.3,1); } .ds-primary svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform .3s cubic-bezier(.16,1,.3,1); } .ds-primary:hover { background: #1C36C4; } .ds-primary:hover svg { transform: translateX(3px); } .ds-primary:active { transform: scale(.97); } .ds-primary:focus-visible { outline: 2px solid #2747E6; outline-offset: 3px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "White pill with a hairline border: Back, Save, Add a subject.",
+      "html": "<button class=\"ds-ghost\">Back</button>",
+      "css": ".ds-ghost { min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid #D2D2D7; background: #fff; color: #1D1D1F; font: 500 16px/1 Inter, system-ui, sans-serif; cursor: pointer; } .ds-ghost:hover { border-color: #86868B; } .ds-ghost:focus-visible { outline: 2px solid #2747E6; outline-offset: 3px; }"
+    },
+    {
+      "name": "Option Tile",
+      "kind": "chip",
+      "refersTo": "option-tile",
+      "description": "Selectable tile for traits and careers; selected gets a cobalt outline and filled tick.",
+      "html": "<label class=\"ds-tile\"><input type=\"checkbox\" checked>Analytical / problem-solver<svg viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"/></svg></label>",
+      "css": ".ds-tile { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 72px; padding: 16px 20px; border-radius: 18px; background: #fff; border: 1px solid #D2D2D7; font: 500 16px/1.3 Inter, system-ui, sans-serif; cursor: pointer; } .ds-tile input { position: absolute; inset: 0; opacity: 0; margin: 0; } .ds-tile svg { width: 22px; height: 22px; padding: 3px; border-radius: 50%; border: 1px solid #D2D2D7; fill: none; stroke: transparent; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; } .ds-tile:hover { border-color: #86868B; } .ds-tile:has(input:checked) { border-color: #2747E6; box-shadow: inset 0 0 0 1px #2747E6; } .ds-tile:has(input:checked) svg { background: #2747E6; border-color: #2747E6; stroke: #fff; }"
+    },
+    {
+      "name": "Status Pill",
+      "kind": "chip",
+      "refersTo": "status-ok",
+      "description": "Icon plus words in the state colour; ok, near and no variants.",
+      "html": "<span class=\"ds-status ds-ok\"><svg viewBox=\"0 0 24 24\"><path d=\"M5 12.5l4.5 4.5L19 7.5\"/></svg>You qualify</span> <span class=\"ds-status ds-near\">1 grade away</span> <span class=\"ds-status ds-no\">Not yet</span>",
+      "css": ".ds-status { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 13px; border-radius: 999px; font: 600 14px/1 Inter, system-ui, sans-serif; } .ds-status svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; } .ds-ok { background: #E7F5EC; color: #1A7A43; } .ds-near { background: #FFF3DC; color: #8A5300; } .ds-no { background: #FDECEA; color: #B3261E; }"
+    },
+    {
+      "name": "Grade Ladder",
+      "kind": "custom",
+      "refersTo": "grade-ladder",
+      "description": "Signature: A+ to G rungs, Needs tag above, You tag below, hatched span between.",
+      "html": "<div class=\"ds-gap\"><p class=\"ds-gap-head\">Kimia: you have C, it needs C+. <span>1 step short.</span></p><div class=\"ds-ladder\" role=\"img\" aria-label=\"Kimia: you have C, it needs C+. 1 grade step short.\"><span class=\"ds-rung\">A+</span><span class=\"ds-rung\">A</span><span class=\"ds-rung\">A-</span><span class=\"ds-rung\">B+</span><span class=\"ds-rung\">B</span><span class=\"ds-rung ds-need\">C+<span class=\"ds-tag\">Needs</span></span><span class=\"ds-rung ds-have\">C<span class=\"ds-tag\">You</span></span><span class=\"ds-rung\">D</span><span class=\"ds-rung\">E</span><span class=\"ds-rung\">G</span></div></div>",
+      "css": ".ds-gap { display: grid; gap: 10px; background: #FFF3DC; border-radius: 20px; padding: 18px 20px 28px; font-family: Inter, system-ui, sans-serif; } .ds-gap-head { margin: 0 0 18px; font-size: 17px; font-weight: 600; color: #1D1D1F; } .ds-gap-head span { color: #8A5300; } .ds-ladder { display: grid; grid-template-columns: repeat(10, minmax(0,1fr)); gap: 4px; max-width: 560px; } .ds-rung { position: relative; height: 42px; border-radius: 10px; background: rgba(255,255,255,.7); display: grid; place-items: center; font-weight: 600; font-size: 15px; color: #6E6E73; } .ds-need { background: #fff; color: #1D1D1F; box-shadow: inset 0 0 0 2px #E0A63A; } .ds-have { background: #1D1D1F; color: #fff; } .ds-tag { position: absolute; top: calc(100% + 5px); left: 50%; transform: translateX(-50%); font-size: 12px; font-weight: 600; color: #6E6E73; white-space: nowrap; } .ds-need .ds-tag { top: auto; bottom: calc(100% + 5px); color: #8A5300; }"
+    },
+    {
+      "name": "Segmented Tabs",
+      "kind": "nav",
+      "refersTo": "segmented-tabs",
+      "description": "Result groups Eligible / Almost / Not yet / Saved with counts.",
+      "html": "<div class=\"ds-seg\" role=\"tablist\"><button role=\"tab\" aria-selected=\"true\">Eligible <span>76</span></button><button role=\"tab\" aria-selected=\"false\">Almost <span>2</span></button><button role=\"tab\" aria-selected=\"false\">Not yet <span>3</span></button><button role=\"tab\" aria-selected=\"false\">Saved <span>0</span></button></div>",
+      "css": ".ds-seg { display: flex; gap: 2px; padding: 4px; background: #E8E8ED; border-radius: 999px; max-width: 620px; font-family: Inter, system-ui, sans-serif; } .ds-seg button { flex: 1; min-height: 44px; border: 0; background: transparent; border-radius: 999px; font: 500 15px/1 inherit; color: #1D1D1F; cursor: pointer; } .ds-seg button span { font-size: 13px; font-weight: 600; color: #6E6E73; } .ds-seg [aria-selected=\"true\"] { background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.1), 0 1px 1px rgba(0,0,0,.04); } .ds-seg [aria-selected=\"true\"] span { color: #2340D6; }"
+    },
+    {
+      "name": "Summary Band",
+      "kind": "custom",
+      "refersTo": "summary-band",
+      "description": "Black results headline band with cobalt glow and state-tinted jump pills.",
+      "html": "<section class=\"ds-night\"><h2>You qualify for 76 of 81 UiTM Diplomas.</h2><div><button class=\"ds-jump ds-jg\"><b>25</b> good chance</button> <button class=\"ds-jump ds-jn\"><b>2</b> are a grade or two away</button></div></section>",
+      "css": ".ds-night { background: radial-gradient(55% 80% at 15% 0%, rgba(39,71,230,.4), transparent 70%), #000; color: #F5F5F7; padding: 64px 40px; display: grid; gap: 24px; font-family: Inter, system-ui, sans-serif; } .ds-night h2 { margin: 0; font: 700 48px/1.06 'Inter Tight', Inter, sans-serif; letter-spacing: -0.032em; max-width: 18ch; } .ds-jump { min-height: 44px; padding: 0 18px; border: 0; border-radius: 999px; font: 500 16px/1 inherit; cursor: pointer; } .ds-jg { background: rgba(48,209,88,.16); color: #8EE6A9; } .ds-jn { background: rgba(255,159,10,.16); color: #FFC56B; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Launch Page for a Life Decision",
+    "overview": "The user pinned this direction: a premium web experience in the spirit of Apple's product pages, applied to choosing a UiTM Diploma. It borrows none of Apple's branding. Big, confident headlines, generous whitespace and full-width bands that alternate white, off-white and black make a serious decision feel calm and considered. The grade ladder is the hero visual: shown large in the welcome showcase, then reused at working size on every near-miss tile.\n\nIt refuses the admin dashboard, the left sidebar, and grids of small boxed cards. Every result still carries its own reasoning in plain sentences.",
+    "keyCharacteristics": [
+      "Alternating full-width bands: white, off-white #F5F5F7, and black with a soft cobalt glow.",
+      "Inter Tight display type at 40 to 80px with tight tracking; Inter for text.",
+      "One cobalt action colour, used only on things you can press.",
+      "Two cards on the Mist ground: a sticky process rail card on the left, one stage card on the right.",
+      "Large rounded surfaces (24 to 32px), with no borders on tiles."
+    ],
+    "rules": [
+      { "name": "The Pressable Cobalt Rule", "body": "Cobalt appears only on things you can press (plus the current-step mark). If it is blue and does nothing, it is wrong.", "section": "colors" },
+      { "name": "The One Meaning Rule", "body": "Green, amber and red mean qualify, near-miss and not yet, nothing else. Merit chips stay neutral and state direction in words.", "section": "colors" }
+    ],
+    "dos": [
+      "Do alternate full-width bands (white, Mist, black) instead of boxing content in cards.",
+      "Do keep cobalt for pressable things and the current step.",
+      "Do state every status in words beside its colour.",
+      "Do keep tap targets at least 44px.",
+      "Do use the grade ladder whenever a grade is the blocker.",
+      "Do keep tabular numerals scoped to figures.",
+      "Do respect `prefers-reduced-motion`."
+    ],
+    "donts": [
+      "Don't turn the rail into dashboard chrome or a nav menu; it is a process tracker card only.",
+      "Don't copy Apple branding, product imagery or the Apple logo; borrow only the design philosophy.",
+      "Don't put borders on tiles or nest a card in a card.",
+      "Don't use gradient text, eyebrow or kicker labels, or side-border accents.",
+      "Don't add a second accent colour or a second display face.",
+      "Don't use em-dashes in UI copy."
+    ]
+  }
+}

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FFFFFF">
+  <title>UniGuide: which UiTM Diploma fits your SPM results</title>
+  <meta name="description" content="Check your SPM results against every UiTM Diploma's Syarat Am and Syarat Khas, see why each one matches, and find the ones you're one grade away from.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231D1D1F'/%3E%3Cpath d='M9 16.5l4.5 4.5L23 11.5' fill='none' stroke='%23fff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preload" href="{{ url_for('static', filename='fonts/inter-tight-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{ url_for('static', filename='fonts/inter-latin.woff2') }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-cross" viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></symbol>
+    <symbol id="i-step" viewBox="0 0 24 24"><path d="M4 18h5v-5h5V8h6"/><path d="M16.5 4.5L20 8l-3.5 3.5"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4l9 16H3z"/><path d="M12 10v4.5M12 17.4v.1"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6v.1"/></symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M7 4h10v16l-5-3.6L7 20z"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-8 8"/><path d="M17 14v5H5V7h5"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M10 7l5 5-5 5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-remove" viewBox="0 0 24 24"><path d="M8 8l8 8M16 8l-8 8"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="11" height="12" rx="2.5"/><path d="M5 15V6.5A2.5 2.5 0 0 1 7.5 4H14"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M19 8a8 8 0 1 0 1 5"/><path d="M19.5 3.5V8H15"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-even" viewBox="0 0 24 24"><path d="M5 9.5h14M5 14.5h14"/></symbol>
+    <symbol id="i-reach" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.5"/><path d="M8.5 13.5L7 21l5-2.6 5 2.6-1.5-7.5"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#stage">Skip to the current step</a>
+
+<header class="gnav">
+  <div class="gnav-inner">
+    <a class="brand" href="/" aria-label="UniGuide home">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M9 16.5l4.5 4.5L23 11.5"/></svg></span>
+      <span class="brand-name">UniGuide</span>
+    </a>
+    <nav class="gnav-links" aria-label="Site">
+      <button type="button" class="gnav-link" data-go="welcome">Overview</button>
+      <button type="button" class="gnav-link" data-go="spm">Check my results</button>
+      <a class="gnav-link" href="https://online.mohe.gov.my/epanduan/ProgramPengajian/kategoriCalon/A?jenprog=spm" target="_blank" rel="noopener">e-Panduan<svg class="ic"><use href="#i-external"/></svg></a>
+    </nav>
+  </div>
+</header>
+<p class="ribbon">An independent guide to UiTM Diplomas. Not an official MOHE, UPU or UiTM site.</p>
+
+<div class="shell">
+<nav class="rail" id="rail" aria-labelledby="rail-h">
+  <h2 class="rail-h" id="rail-h">Current process</h2>
+  <ol class="steps" id="steps"></ol>
+  <div class="rail-foot">
+    <p class="rail-note">Your answers are saved in this browser, so you can leave and come back.</p>
+    <button type="button" class="link-btn" id="clear">Start over</button>
+  </div>
+</nav>
+
+<main class="stage" id="stage" data-current="welcome">
+  <form id="form" novalidate autocomplete="off">
+
+    <section class="step step-welcome" id="step-welcome" data-step="welcome" aria-labelledby="h-welcome">
+      <div class="hero">
+        <h1 id="h-welcome" tabindex="-1">Which UiTM Diploma fits your SPM results?</h1>
+        <p class="purpose">UniGuide checks your grades against the Syarat Am and Syarat Khas of every UiTM Diploma on MOHE e-Panduan, then shows you why each one does or doesn't fit.</p>
+        <div class="hero-ctas">
+          <button type="button" class="primary-btn" id="start" data-start>Start with my SPM results<svg class="ic"><use href="#i-arrow"/></svg></button>
+          <a class="more-link" href="#how">See how it works<svg class="ic"><use href="#i-next"/></svg></a>
+        </div>
+        <div id="welcome-body" class="welcome-error"></div>
+      </div>
+
+      <section class="band band-dark" id="how" aria-labelledby="h-how">
+        <div class="band-inner">
+          <h2 id="h-how"></h2>
+          <p class="band-lede" id="how-lede"></p>
+          <div class="pair" id="promises"></div>
+        </div>
+      </section>
+
+      <section class="band band-light" aria-labelledby="h-chance">
+        <div class="band-inner">
+          <h2 id="h-chance">Good chance. Competitive. Reach.</h2>
+          <p class="band-lede">Every Diploma you qualify for is sorted by how your estimated merit compares with the applicants it took last time.</p>
+          <div class="tiers-intro" id="tiers-intro"></div>
+        </div>
+      </section>
+
+      <section class="band band-cta" aria-labelledby="h-cta">
+        <div class="band-inner">
+          <h2 id="h-cta">Bring your SPM slip. It takes about two minutes.</h2>
+          <button type="button" class="primary-btn" data-start>Start with my SPM results<svg class="ic"><use href="#i-arrow"/></svg></button>
+          <p class="src" id="welcome-src"></p>
+        </div>
+      </section>
+    </section>
+
+    <section class="step" id="step-spm" data-step="spm" aria-labelledby="h-spm" hidden>
+      <div class="step-head">
+        <h2 id="h-spm" tabindex="-1">Your SPM results</h2>
+        <p class="purpose">Syarat Am and Syarat Khas are checked against these grades, so enter them as they appear on your slip.</p>
+      </div>
+      <div class="step-body">
+        <div class="block">
+          <div class="block-head">
+            <h3>Core subjects</h3>
+            <button type="button" class="link-btn" id="sample">Try sample grades</button>
+          </div>
+          <p class="hint">All five are needed.</p>
+          <div id="core" class="grade-list"></div>
+          <p class="field-error" id="core-error" hidden></p>
+        </div>
+        <div class="block">
+          <h3>Other subjects you took</h3>
+          <p class="hint">Add every subject on your slip. More subjects can open more programs.</p>
+          <div id="electives" class="grade-list"></div>
+          <button type="button" class="ghost-btn" id="add-subject"><svg class="ic"><use href="#i-plus"/></svg>Add a subject</button>
+        </div>
+        <div class="block">
+          <h3>Stream and co-curricular</h3>
+          <label class="number-row stream-row" for="aliran">
+            <span>Your SPM stream (aliran) <small id="aliran-hint">Optional. Decides which two subjects count as your package subjects in the official merit formula.</small></span>
+            <select id="aliran">
+              <option value="">Not sure: use my best</option>
+              <option value="STEMA">STEM A</option>
+              <option value="STEMB">STEM B</option>
+              <option value="STEMC">STEM C</option>
+              <option value="KSI">Kemanusiaan dan Sastera Ikhtisas / lain-lain</option>
+            </select>
+          </label>
+          <label class="number-row" for="koko">
+            <span>Co-curricular marks <small>Optional, 0 to 10. Only used for your estimated merit.</small></span>
+            <input type="number" id="koko" min="0" max="10" step="0.1" inputmode="decimal" value="7">
+          </label>
+        </div>
+      </div>
+      <div class="step-foot">
+        <div class="step-foot-inner">
+          <button type="button" class="ghost-btn" data-go="welcome">Back</button>
+          <button type="button" class="primary-btn" data-next="personality">Continue<svg class="ic"><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="step" id="step-personality" data-step="personality" aria-labelledby="h-personality" hidden>
+      <div class="step-head">
+        <h2 id="h-personality" tabindex="-1">How you like to work</h2>
+        <p class="purpose">Programs that suit your working style get up to 30 extra fit points. This doesn't change what you qualify for.</p>
+      </div>
+      <div class="step-body">
+        <div class="block">
+          <div class="block-head">
+            <h3>Your working style</h3>
+            <span class="counter" id="trait-count" aria-live="polite">0 of 3</span>
+          </div>
+          <p class="hint" id="trait-hint">Pick up to three, or skip this step.</p>
+          <div id="traits" class="chips" role="group" aria-labelledby="h-personality" aria-describedby="trait-hint"></div>
+        </div>
+      </div>
+      <div class="step-foot">
+        <div class="step-foot-inner">
+          <button type="button" class="ghost-btn" data-go="spm">Back</button>
+          <button type="button" class="primary-btn" data-next="career">Continue<svg class="ic"><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="step" id="step-career" data-step="career" aria-labelledby="h-career" hidden>
+      <div class="step-head">
+        <h2 id="h-career" tabindex="-1">Where you're heading</h2>
+        <p class="purpose">Programs in your target field get 40 fit points, and related fields get 20. Pick "Not sure yet" to rank by grades and style only.</p>
+      </div>
+      <div class="step-body">
+        <div class="block">
+          <div id="careers" class="chips" role="radiogroup" aria-labelledby="h-career"></div>
+        </div>
+      </div>
+      <div class="step-foot">
+        <div class="step-foot-inner">
+          <button type="button" class="ghost-btn" data-go="personality">Back</button>
+          <button type="submit" class="primary-btn" id="submit">Show my diplomas</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="step step-processing" id="step-processing" data-step="processing" aria-labelledby="h-processing" hidden>
+      <div class="step-head">
+        <h2 id="h-processing" tabindex="-1">Checking your results</h2>
+        <p class="purpose">UniGuide's IF-THEN rules are running over every UiTM Diploma.</p>
+      </div>
+      <div class="step-body" id="processing-body" aria-live="polite"></div>
+    </section>
+
+    <section class="step step-result" id="step-result" data-step="result" aria-labelledby="results-title" hidden>
+      <div id="results-body" class="results-body"></div>
+    </section>
+  </form>
+</main>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-cols">
+      <nav aria-labelledby="f-guide">
+        <h2 id="f-guide">UniGuide</h2>
+        <ul>
+          <li><button type="button" data-go="welcome">Overview</button></li>
+          <li><button type="button" data-go="spm">Check my results</button></li>
+          <li><a href="#how" data-go="welcome">How it works</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="f-src">
+        <h2 id="f-src">Official sources</h2>
+        <ul>
+          <li><a href="https://online.mohe.gov.my/epanduan/ProgramPengajian/kategoriCalon/A?jenprog=spm" target="_blank" rel="noopener">MOHE e-Panduan</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer-legal">An independent guide to UiTM Diplomas. Not an official MOHE, UPU or UiTM site. Always confirm on e-Panduan before you apply through UPU.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<p class="sr-only" id="announce" aria-live="polite"></p>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

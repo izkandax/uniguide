@@ -1,0 +1,53 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# Flask / local config and secrets
+instance/
+.env
+.env.*
+!.env.example
+.flaskenv
+
+# ---- Front end / Node (scraper) ----
+node_modules/
+npm-debug.log*
+.npm/
+
+# ---- Logs and temp files ----
+*.log
+*.tmp
+*.bak
+
+# ---- Editors and OS ----
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Tooling ----
+# Claude Code: keep the shared launch config, ignore personal settings
+.claude/settings.local.json
+# Browser-test logs (also self-ignored)
+.playwright-mcp/
