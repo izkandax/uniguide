@@ -7,7 +7,7 @@ from knowledge_base import COMMON_SUBJECTS, FIELDS, GRADE_RANK, TRAITS
 
 DATA_FILE = Path(__file__).resolve().parent / "data" / "uitm_diplomas.json"
 REQ_TYPES = {"subject", "n_of_groups", "any_n", "any_of"}
-SPECIAL_TYPES = {"bumiputera", "interview", "health", "citizen", "note"}
+SPECIAL_TYPES = {"interview", "health", "note"}
 
 
 class DataValidationError(ValueError):

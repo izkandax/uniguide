@@ -18,7 +18,7 @@ UniGuide is a knowledge-based advisor. It takes a student's SPM grades, working-
 Success means a student leaves knowing which programs they qualify for, why each one was ranked as it was, and what is blocking the rest.
 
 ## Positioning
-UniGuide shows its reasoning. Every match, rejection and near-miss comes from named IF-THEN rules (AM-n, KHAS-n, KHAS-BUMI, S-CAREER, S-TRAIT, S-STRENGTH, S-MERIT, NEAR-MISS), and the student can read the rule trace that produced it. It is scoped tightly to UiTM Diplomas and built on requirements extracted from MOHE e-Panduan, not on generic course descriptions.
+UniGuide shows its reasoning. Every match, rejection and near-miss comes from named IF-THEN rules (AM-n, KHAS-n, KHAS-TEST, S-CAREER, S-TRAIT, S-STRENGTH, S-MERIT, NEAR-MISS), and the student can read the rule trace that produced it. It is scoped tightly to UiTM Diplomas and built on requirements extracted from MOHE e-Panduan, not on generic course descriptions.
 
 ## Operating Context
 - Used in a web browser, after SPM results are released and before or during the UPU application window.
@@ -27,12 +27,12 @@ UniGuide shows its reasoning. Every match, rejection and near-miss comes from na
 
 ## Capabilities and Constraints
 - **Scope:** UiTM (IPTA) Diploma programs only. Currently 81 programs.
-- **Inputs:** SPM subject grades (A+ to G, TH), up to 3 working-style traits (analytical, creative/visual, people-oriented, structured/administrative, hands-on/technical), one career target from 8 fields, citizenship, Bumiputera status, and co-curricular marks (0–10).
+- **Inputs:** SPM subject grades (A+ to G, TH), up to 3 working-style traits (analytical, creative/visual, people-oriented, structured/administrative, hands-on/technical), one career target from 8 fields, their SPM stream (aliran, optional), and co-curricular marks (0–10).
 - **Outputs:** three groups (Eligible & best-matched, Near-miss, Other / unmet requirements), each program with its fit score, unmet Syarat lines and a full rule trace.
-- **Hard facts to respect:** all 81 programs are Bumiputera-only, and 19 require a test or interview. That can only be flagged, not checked.
+- **Hard facts to respect:** 19 of the 81 programs require a test or interview. That can only be flagged, not checked. UniGuide evaluates academic requirements only.
 - **Approximations:** estimated merit is an approximation, not the official UPU formula. Program field and trait profiles are expert judgement, not e-Panduan data. e-Panduan's `#` badge has no published legend, so UniGuide shows it as-is.
 - **Stack (existing):** Python + Flask (`app.py`, `rules_engine.py`, `data_loader.py`, `knowledge_base.py`), a server-rendered HTML template, plain CSS and vanilla JS. Endpoints are `GET /api/meta` and `POST /api/evaluate`.
-- **Terminology:** keep the official BM terms: Syarat Am, Syarat Khas, ATAU/DAN, mata pelajaran names (Bahasa Melayu, Matematik Tambahan, …), Bumiputera, purata markah merit, temu duga.
+- **Terminology:** keep the official BM terms: Syarat Am, Syarat Khas, ATAU/DAN, mata pelajaran names (Bahasa Melayu, Matematik Tambahan, …), aliran, purata markah merit, temu duga.
 
 ## Brand Commitments
 - Name: **UniGuide**.

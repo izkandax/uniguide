@@ -1,13 +1,11 @@
 """UniGuide rule engine: explicit IF-THEN rules with a human-readable trace.
 
 Hard rules (eligibility)
-  AM-CITIZEN   IF student is a Malaysian citizen                     THEN pass ELSE fail
   AM-n         IF grade(subject) >= min_grade (per Syarat Am line)    THEN pass ELSE fail
   KHAS-n       IF grade(subject) >= min_grade (per Syarat Khas line)  THEN pass ELSE fail
                n_of_groups: IF N distinct subjects (one per listed group, "/" = ATAU) reach min_grade
                any_n:       IF N subjects (not already counted, when stated) reach min_grade
                any_of:      IF any ATAU alternative passes
-  KHAS-BUMI    IF program is open to Bumiputera only THEN student must be Bumiputera
   KHAS-TEST    IF program requires a test / interview THEN flag (cannot be checked offline)
 
 Soft rules (ranking, eligible programs + near-misses)
@@ -56,13 +54,11 @@ def list_subjects(names, limit=4):
 
 
 class Student:
-    def __init__(self, grades, traits=(), career=None, bumiputera=True, citizen=True, kokurikulum=0.0, stream=None):
+    def __init__(self, grades, traits=(), career=None, kokurikulum=0.0, stream=None):
         self.grades = {norm(k): v for k, v in grades.items() if v in GRADE_RANK}
         self.display = {norm(k): k for k in grades}
         self.traits = [t for t in traits if t in TRAITS]
         self.career = career if career in FIELDS else None
-        self.bumiputera = bool(bumiputera)
-        self.citizen = bool(citizen)
         self.kokurikulum = max(0.0, min(10.0, float(kokurikulum or 0)))
         self.stream = stream if stream in MERIT_STREAMS else None   # None = "not sure": use the best-scoring stream
 
@@ -264,35 +260,13 @@ def run_section(section, prefix, st, unmet, already_counted=()):
 
 
 def evaluate_program(p, st):
-    unmet_raw, flags, blocking = [], [], []
-    am_items = [{"id": "AM-CITIZEN", "outcome": "pass" if st.citizen else "fail",
-                 "label": "Malaysian citizen with MyKad",
-                 "detail": "You said you are a Malaysian citizen." if st.citizen else "You said you are not a Malaysian citizen.",
-                 "official": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.", "subjects": [], "gaps": []}]
-    if not st.citizen:
-        blocking.append("citizen")
-        unmet_raw.append(("AM", 0, {"id": "AM-CITIZEN", "section": "Syarat Am", "label": am_items[0]["label"],
-                                    "detail": am_items[0]["detail"], "official": am_items[0]["official"],
-                                    "subjects": [], "gaps": [], "steps": None}))
-    items, am_gap = run_section(p["syarat_am"], "AM", st, unmet_raw)
-    am_items += items
+    unmet_raw, flags = [], []
+    am_items, am_gap = run_section(p["syarat_am"], "AM", st, unmet_raw)
     am_named = {norm(r["subject"]) for r in p["syarat_am"]["requirements"] if r["type"] == "subject"}
     khas_items, khas_gap = run_section(p["syarat_khas"], "KHAS", st, unmet_raw, am_named)
 
     for sc in p["syarat_khas"].get("special_conditions", []):
-        if sc["type"] == "bumiputera":
-            ok = st.bumiputera
-            khas_items.append({"id": "KHAS-BUMI", "outcome": "pass" if ok else "fail",
-                               "label": "Open to Bumiputera applicants only",
-                               "detail": "You said you are Bumiputera." if ok else "You said you are not Bumiputera.",
-                               "official": sc["text"], "subjects": [], "gaps": []})
-            if not ok:
-                blocking.append("bumiputera")
-                unmet_raw.append(("KHAS", 900, {"id": "KHAS-BUMI", "section": "Syarat Khas",
-                                                "label": "Open to Bumiputera applicants only",
-                                                "detail": "You said you are not Bumiputera.", "official": sc["text"],
-                                                "subjects": [], "gaps": [], "steps": None}))
-        elif sc["type"] in ("interview", "health", "note"):
+        if sc["type"] in ("interview", "health", "note"):
             label = {"interview": "Pass the program's test and/or interview (temu duga)",
                      "health": "Meet the stated health or physical condition",
                      "note": "Additional condition"}[sc["type"]]
@@ -304,7 +278,7 @@ def evaluate_program(p, st):
     unmet = [u for _, _, u in sorted(unmet_raw, key=lambda x: (x[0] != "AM", x[1]))]
     total_gap = am_gap + khas_gap
     eligible = not unmet
-    near_miss = (not eligible and not blocking and total_gap <= NEAR_MISS_MAX_STEPS)
+    near_miss = (not eligible and total_gap <= NEAR_MISS_MAX_STEPS)
 
     est = st.estimated_merit()
     m = p.get("merit")
@@ -325,11 +299,11 @@ def evaluate_program(p, st):
     return {
         "code": p["code"], "name": p["name"], "merit": m, "estimated_merit": est,
         "merit_band": merit_band, "merit_gap": None if m is None else round(est - m, 1),
-        "badges": [b for b in p.get("badges", []) if b != "Bumiputera"], "markers": p.get("markers", []),
+        "badges": p.get("badges", []), "markers": p.get("markers", []),
         "field": p["field"], "field_label": FIELDS.get(p["field"], p["field"]),
         "traits": p.get("traits", []), "status": status, "eligible": eligible, "near_miss": near_miss,
         "chance": chance, "steps_short": total_gap if near_miss else None,
-        "fit_score": score, "unmet": unmet, "flags": flags, "blocked_by": blocking,
+        "fit_score": score, "unmet": unmet, "flags": flags,
         "trace": {"am": am_items, "khas": khas_items, "rank": rank_items},
     }
 
@@ -399,20 +373,13 @@ def evaluate_all(programs, student):
     eligible = sorted([r for r in results if r["eligible"]], key=key)
     near = sorted([r for r in results if r["near_miss"]], key=lambda r: (r["steps_short"], key(r)))
     other = sorted([r for r in results if r["status"] == "no"], key=lambda r: (len(r["unmet"]), r["name"]))
-    blocked_all = None
-    if results and not eligible and not near:
-        for reason in ("citizen", "bumiputera"):
-            if all(reason in r["blocked_by"] for r in results):
-                blocked_all = reason
-                break
     return {
         "student": {"estimated_merit": student.estimated_merit(), "merit_stream": student.merit_breakdown()["stream_label"], "stream_chosen": bool(student.stream), "traits": student.traits,
-                    "career": student.career, "bumiputera": student.bumiputera, "citizen": student.citizen},
+                    "career": student.career},
         "counts": {"total": len(results), "eligible": len(eligible), "near_miss": len(near), "other": len(other),
                    "good": sum(r["chance"] == "good" for r in eligible),
                    "competitive": sum(r["chance"] == "competitive" for r in eligible),
                    "reach": sum(r["chance"] == "reach" for r in eligible)},
-        "blocked_all": blocked_all,
         "eligible": eligible, "near_miss": near, "not_eligible": other,
     }
 

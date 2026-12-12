@@ -97,16 +97,16 @@ def parse_grade(text):
     return m.group(1) if m else None
 
 
+# Non-academic eligibility lines are out of UniGuide's scope: never parsed or kept.
+OUT_OF_SCOPE = re.compile(r"(?i)warganegara|berketurunan|bumiputera")
+
+
 def classify_special(text):
     t = text.lower()
-    if "berketurunan" in t or "bumiputera" in t:
-        return {"type": "bumiputera", "text": text}
     if "temu duga" in t or "temuduga" in t or "ujian" in t:
         return {"type": "interview", "text": text}
     if any(k in t for k in ("buta warna", "rabun warna", "kesihatan", "cacat", "fizikal", "tidak mempunyai")):
         return {"type": "health", "text": text}
-    if "warganegara" in t:
-        return {"type": "citizen", "text": text}
     return {"type": "note", "text": text}
 
 
@@ -141,7 +141,7 @@ def parse_khas(khas_html):
         nonlocal pending_or
         txt = node.text()
         rows = [td.text() for tr in node.find_all("tr") for td in list(tr.find_all("td"))[1:2]]
-        if not txt:
+        if not txt or OUT_OF_SCOPE.search(txt):
             return
         raw.append(txt + ((" " + " • ".join(rows)) if rows else ""))
         req = unit_to_requirement(txt, rows)
@@ -180,7 +180,7 @@ def parse_khas(khas_html):
 def parse_am(items):
     reqs, specials = [], []
     for it in items:
-        if "Memiliki Sijil Pelajaran Malaysia" in it:
+        if "Memiliki Sijil Pelajaran Malaysia" in it or OUT_OF_SCOPE.search(it):
             continue
         m = re.match(r"Gred\s+([A-G][+-]?)\s+bagi\s+matapelajaran\s+(.+?)\.?$", it)
         if m:
@@ -206,7 +206,7 @@ def parse_card(card_text):
     name = re.sub(r"\s*(#|\bBaru\b)\s*", " ", title).strip()
     badges = []
     for l in lines[1:6]:
-        if "Bumiputera" in l or "STEM" in l or "TVET" in l:
+        if "STEM" in l or "TVET" in l:
             badges = l.split()
             break
     merit = None
@@ -235,7 +235,7 @@ def main():
             "code": code, "name": name, "institution": "Universiti Teknologi MARA (UiTM)",
             "level": "Diploma", "year": year, "merit": merit, "badges": badges, "markers": markers,
             "field": field, "secondary_fields": secondary, "traits": traits,
-            "syarat_am": {"raw": r["amItems"], "requirements": am_reqs, "special_conditions": am_specials},
+            "syarat_am": {"raw": [it for it in r["amItems"] if not OUT_OF_SCOPE.search(it)], "requirements": am_reqs, "special_conditions": am_specials},
             "syarat_khas": {"raw": k_raw, "requirements": k_reqs, "special_conditions": k_specials},
         })
 

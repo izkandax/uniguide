@@ -48,10 +48,10 @@ Result of the 2026-12-12 run: 81 of 81 programs saved, none skipped. One program
 ```json
 {
   "code": "UE4723001", "name": "DIPLOMA KEJURURAWATAN", "merit": 84.72,
-  "badges": ["STEM", "Bumiputera"], "markers": ["#", "Baru"],
+  "badges": ["STEM"], "markers": ["#", "Baru"],
   "field": "health_applied_sci", "secondary_fields": [], "traits": ["people", "hands_on"],
-  "syarat_am":   {"raw": ["..."], "requirements": ["REQ"], "special_conditions": [{"type": "citizen", "text": "..."}]},
-  "syarat_khas": {"raw": ["..."], "requirements": ["REQ"], "special_conditions": [{"type": "bumiputera|interview|health|note", "text": "..."}]}
+  "syarat_am":   {"raw": ["..."], "requirements": ["REQ"], "special_conditions": []},
+  "syarat_khas": {"raw": ["..."], "requirements": ["REQ"], "special_conditions": [{"type": "interview|health|note", "text": "..."}]}
 }
 ```
 `REQ` takes one of these forms:
@@ -64,12 +64,11 @@ Result of the 2026-12-12 run: 81 of 81 programs saved, none skipped. One program
 
 ## IF-THEN rules
 **Hard rules (eligibility)**
-- `AM-CITIZEN`: IF the student is a Malaysian citizen THEN pass.
 - `AM-n` / `KHAS-n`: IF the grade requirement on that line is met THEN pass. ELSE the exact unmet line is
   reported, with the student's grade and the number of grade steps short.
-- `KHAS-BUMI`: IF the program is Bumiputera-only AND the student is not Bumiputera THEN not eligible.
-- The UI no longer asks about citizenship or Bumiputera status, because every UiTM Diploma requires both. The API defaults `citizen` and `bumiputera` to true, and the results page hides these two rows from the displayed Syarat.
 - `KHAS-TEST`: IF the program requires a test or interview THEN it is flagged. SPM grades alone cannot check this.
+- `KHAS-NOTE`: IF the program states another condition UniGuide can't check (for example a health requirement) THEN it is flagged.
+- UniGuide only evaluates academic requirements. The parser (`scraper/parse_raw.py`) drops non-academic eligibility lines (`OUT_OF_SCOPE`), so they appear nowhere in the data, rules or UI.
 
 **Soft rules (ranking, fit score 0–100)**
 - `S-CAREER` +40 when the program's field is the student's target. `S-CAREER-2` +20 when the target is a secondary field.
@@ -86,8 +85,7 @@ Result of the 2026-12-12 run: 81 of 81 programs saved, none skipped. One program
 
 **Trace output.** Each result's `trace` is grouped as `{am, khas, rank}`. Every entry carries an `id` (for example `KHAS-2`),
 an `outcome`, a plain-English `label`, a student-specific `detail` and the `official` e-Panduan wording. Unmet entries
-also carry `gaps: [{subject, have, need, steps}]`, which the UI draws as the grade ladder. `blocked_all` is set when
-every program fails on the same citizenship or Bumiputera condition.
+also carry `gaps: [{subject, have, need, steps}]`, which the UI draws as the grade ladder.
 
 ## Using the UI
 - The page is a six-step flow with a "Current process" rail on the left: Welcome, SPM Result, Personality, Career,

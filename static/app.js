@@ -20,9 +20,6 @@ const CHANCE = {
   reach: ["Reach", "You qualify, but your merit is more than 10 points below the average, so you'd be up against applicants with higher merit."],
 };
 
-// Citizenship and Bumiputera rules apply to every UiTM Diploma, so they are not shown as Syarat (the engine still evaluates them)
-const HIDDEN_RULES = new Set(["AM-CITIZEN", "KHAS-BUMI"]);
-const visibleRules = (items) => items.filter(t => !HIDDEN_RULES.has(t.id));
 const ORDINAL = ["1st", "2nd", "3rd"];
 const TIER_ICON = { good: "check", competitive: "even", reach: "reach" };
 let TOP = new Map();   // code -> rank (1..3), straight from the engine's eligible order
@@ -186,7 +183,6 @@ function payload() {
   s.electives.forEach(([sub, g]) => { if (sub && g) grades[sub] = g; });
   Object.entries(s.core).forEach(([sub, g]) => { if (g) grades[sub] = g; });
   if (s.religionGrade) grades[s.religion] = s.religionGrade;
-  // every UiTM Diploma requires citizenship and Bumiputera status, so UniGuide no longer asks; the API defaults both to true
   return { grades, traits: s.traits, career: s.career || null, kokurikulum: s.koko, stream: s.aliran || null };
 }
 function persist() { try { localStorage.setItem(STORE, JSON.stringify(readState())); } catch (_) {} }
@@ -651,7 +647,7 @@ function meritEl(r) {
   return el("span", { class: `merit ${r.merit_band}` }, "Your ", el("b", { text: `~${fmt(r.estimated_merit)}%` }), ` vs avg ${fmt(r.merit)}%: ${word}`);
 }
 function reasonsEl(r) {
-  const met = visibleRules([...r.trace.am, ...r.trace.khas]).filter(t => t.outcome === "pass").length;
+  const met = [...r.trace.am, ...r.trace.khas].filter(t => t.outcome === "pass").length;
   const ul = el("ul", { class: "reasons" },
     el("li", {}, icon("check", "yes"), el("span", { text: `Meets all ${met} Syarat Am and Syarat Khas requirements you can check` }), el("span")));
   r.trace.rank.filter(t => t.outcome === "pass").slice(0, 3).forEach(t => ul.append(el("li", {}, icon("check", "yes"), el("span", { text: t.label }), el("span", { class: "pts", text: `+${t.points}` }))));
@@ -674,7 +670,7 @@ function gapEl(g, u, tone = "") {
 function unmetEl(r) {
   const out = [];
   const list = el("ul", { class: "unmet" });
-  visibleRules(r.unmet).forEach(u => {
+  r.unmet.forEach(u => {
     const ladders = u.gaps.filter(g => g.steps != null);
     if (ladders.length) { ladders.forEach(g => out.push(gapEl(g, u, "no"))); return; }
     list.append(el("li", {}, icon("cross"),
@@ -701,8 +697,8 @@ function traceEl(r) {
     const tally = [`${pass} of ${pass + fail} met`, flag ? `${flag} to check yourself` : null].filter(Boolean).join(", ");
     groups.push(el("section", { class: "trace-group" }, el("h4", {}, title, el("span", { text: tally })), items.map(rowEl)));
   };
-  sec("Syarat Am", visibleRules(r.trace.am));
-  sec("Syarat Khas", visibleRules(r.trace.khas));
+  sec("Syarat Am", r.trace.am);
+  sec("Syarat Khas", r.trace.khas);
   if (r.trace.rank.length) {
     groups.push(el("section", { class: "trace-group" },
       el("h4", {}, "Ranking", el("span", { text: r.fit_score != null ? `fit ${r.fit_score} of 100` : "" })), r.trace.rank.map(rowEl)));

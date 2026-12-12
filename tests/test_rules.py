@@ -58,11 +58,6 @@ class HardRuleTests(unittest.TestCase):
         gaps = [g for u in r["unmet"] for g in u["gaps"]]
         self.assertIn({"subject": "Kimia", "have": "C", "need": "C+", "steps": 1}, gaps)
 
-    def test_all_blocked_by_bumiputera_is_reported(self):
-        out = evaluate_all(PROGRAMS.values(), Student(BASE, bumiputera=False))
-        self.assertEqual(out["blocked_all"], "bumiputera")
-        self.assertEqual(out["counts"]["eligible"], 0)
-
     def test_chance_tiers_cover_all_eligible(self):
         out = evaluate_all(PROGRAMS.values(), Student(dict(BASE, Matematik="A"), kokurikulum=8))
         c = out["counts"]
@@ -76,11 +71,15 @@ class HardRuleTests(unittest.TestCase):
         self.assertFalse(r["eligible"])
         self.assertTrue(any("counted" in u["detail"] for u in r["unmet"]))
 
-    def test_not_bumiputera_blocks_and_is_not_near_miss(self):
-        g = dict(BASE)
-        r = evaluate_program(PROGRAMS["UE4340001"], Student(g, bumiputera=False))
-        self.assertFalse(r["eligible"])
-        self.assertFalse(r["near_miss"])
+    def test_only_grade_and_flag_rules_remain(self):
+        # Syarat Am / Khas rows come only from grade requirements and flagged conditions
+        out = evaluate_all(PROGRAMS.values(), Student(BASE))
+        for r in out["eligible"] + out["near_miss"] + out["not_eligible"]:
+            for t in r["trace"]["am"] + r["trace"]["khas"]:
+                self.assertRegex(t["id"], r"^(AM|KHAS)-(\d+|TEST|NOTE)$")
+        types = {s["type"] for p in PROGRAMS.values() for sec in ("syarat_am", "syarat_khas")
+                 for s in p[sec]["special_conditions"]}
+        self.assertLessEqual(types, {"interview", "health", "note"})
 
     def test_interview_flagged(self):
         flagged = [c for c, p in PROGRAMS.items()

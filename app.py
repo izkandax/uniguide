@@ -48,8 +48,6 @@ def evaluate():
         grades=grades,
         traits=body.get("traits") or [],
         career=body.get("career"),
-        bumiputera=body.get("bumiputera", True),
-        citizen=body.get("citizen", True),
         kokurikulum=koko,
         stream=body.get("stream") or None,   # STEMA, STEMB, STEMC, KSI; anything else = best-scoring stream
     )

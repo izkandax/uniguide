@@ -29,9 +29,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 66.56,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [
         "#"
       ],
@@ -43,7 +41,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -70,19 +67,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred B dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred C dalam mana-mana LIMA (5) mata pelajaran",
-          "Lulus ujian dan / atau temu duga yang ditetapkan.",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Lulus ujian dan / atau temu duga yang ditetapkan."
         ],
         "requirements": [
           {
@@ -103,10 +94,6 @@
           {
             "type": "interview",
             "text": "Lulus ujian dan / atau temu duga yang ditetapkan."
-          },
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
           }
         ]
       }
@@ -118,9 +105,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 89.09,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [
         "#"
       ],
@@ -132,7 +117,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -159,12 +143,7 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
@@ -172,8 +151,7 @@
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Bahasa Arab / Bahasa Arab Tinggi / Turath Bahasa Arab / Al-lughah Al-arabiah Al-mu'asirah / Al-adab Wa Al-balaghah",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Lulus ujian dan / atau temu duga yang ditetapkan.",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Lulus ujian dan / atau temu duga yang ditetapkan."
         ],
         "requirements": [
           {
@@ -233,10 +211,6 @@
           {
             "type": "interview",
             "text": "Lulus ujian dan / atau temu duga yang ditetapkan."
-          },
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
           }
         ]
       }
@@ -248,9 +222,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": null,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [
         "#",
         "Baru"
@@ -263,7 +235,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -290,19 +261,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Lulus ujian dan / atau temu duga yang ditetapkan.",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Lulus ujian dan / atau temu duga yang ditetapkan."
         ],
         "requirements": [
           {
@@ -328,10 +293,6 @@
           {
             "type": "interview",
             "text": "Lulus ujian dan / atau temu duga yang ditetapkan."
-          },
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
           }
         ]
       }
@@ -343,9 +304,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 61.32,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [
         "#"
       ],
@@ -357,7 +316,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -384,19 +342,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Lulus ujian dan / atau temu duga yang ditetapkan.",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Lulus ujian dan / atau temu duga yang ditetapkan."
         ],
         "requirements": [
           {
@@ -422,10 +374,6 @@
           {
             "type": "interview",
             "text": "Lulus ujian dan / atau temu duga yang ditetapkan."
-          },
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
           }
         ]
       }
@@ -437,9 +385,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 74.18,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "comm_media_design",
       "secondary_fields": [],
@@ -449,7 +395,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -476,18 +421,12 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -509,12 +448,7 @@
             "text": "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -524,9 +458,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 76.44,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "comm_media_design",
       "secondary_fields": [
@@ -539,7 +471,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -566,18 +497,12 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -599,12 +524,7 @@
             "text": "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -614,9 +534,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 66.5,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "comm_media_design",
       "secondary_fields": [],
@@ -626,7 +544,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -653,18 +570,12 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -686,12 +597,7 @@
             "text": "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -701,9 +607,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 60.29,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [
         "#"
       ],
@@ -717,7 +621,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -744,19 +647,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Lulus ujian dan / atau temu duga yang ditetapkan.",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Lulus ujian dan / atau temu duga yang ditetapkan."
         ],
         "requirements": [
           {
@@ -782,10 +679,6 @@
           {
             "type": "interview",
             "text": "Lulus ujian dan / atau temu duga yang ditetapkan."
-          },
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
           }
         ]
       }
@@ -797,9 +690,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 69.22,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [
         "#"
       ],
@@ -813,7 +704,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -840,19 +730,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Lulus ujian dan / atau temu duga yang ditetapkan.",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Lulus ujian dan / atau temu duga yang ditetapkan."
         ],
         "requirements": [
           {
@@ -878,10 +762,6 @@
           {
             "type": "interview",
             "text": "Lulus ujian dan / atau temu duga yang ditetapkan."
-          },
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
           }
         ]
       }
@@ -893,9 +773,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 68.85,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [
         "#"
       ],
@@ -907,7 +785,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -934,19 +811,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Lulus ujian dan / atau temu duga yang ditetapkan.",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Lulus ujian dan / atau temu duga yang ditetapkan."
         ],
         "requirements": [
           {
@@ -972,10 +843,6 @@
           {
             "type": "interview",
             "text": "Lulus ujian dan / atau temu duga yang ditetapkan."
-          },
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
           }
         ]
       }
@@ -987,9 +854,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 67.2,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "comm_media_design",
       "secondary_fields": [
@@ -1001,7 +866,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -1028,19 +892,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C+ dalam mata pelajaran Bahasa Melayu.",
           "Mendapat sekurang-kurangnya Gred B dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -1068,12 +926,7 @@
             "text": "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -1083,9 +936,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": null,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [
         "#",
         "Baru"
@@ -1098,7 +949,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -1125,19 +975,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Lulus ujian dan / atau temu duga yang ditetapkan.",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Lulus ujian dan / atau temu duga yang ditetapkan."
         ],
         "requirements": [
           {
@@ -1163,10 +1007,6 @@
           {
             "type": "interview",
             "text": "Lulus ujian dan / atau temu duga yang ditetapkan."
-          },
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
           }
         ]
       }
@@ -1178,9 +1018,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": null,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [
         "#",
         "Baru"
@@ -1192,7 +1030,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -1219,19 +1056,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Lulus ujian dan / atau temu duga yang ditetapkan.",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Lulus ujian dan / atau temu duga yang ditetapkan."
         ],
         "requirements": [
           {
@@ -1257,10 +1088,6 @@
           {
             "type": "interview",
             "text": "Lulus ujian dan / atau temu duga yang ditetapkan."
-          },
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
           }
         ]
       }
@@ -1272,9 +1099,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": null,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [
         "#",
         "Baru"
@@ -1289,7 +1114,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -1316,19 +1140,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Lulus ujian dan / atau temu duga yang ditetapkan.",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Lulus ujian dan / atau temu duga yang ditetapkan."
         ],
         "requirements": [
           {
@@ -1354,10 +1172,6 @@
           {
             "type": "interview",
             "text": "Lulus ujian dan / atau temu duga yang ditetapkan."
-          },
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
           }
         ]
       }
@@ -1370,8 +1184,7 @@
       "year": "2026",
       "merit": 71.26,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [
         "#"
@@ -1386,7 +1199,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -1413,20 +1225,14 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Fizik / Kimia / Sains Tambahan / Sains",
           "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Bahasa Inggeris.",
-          "Lulus ujian dan / atau temu duga yang ditetapkan.",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Lulus ujian dan / atau temu duga yang ditetapkan."
         ],
         "requirements": [
           {
@@ -1466,10 +1272,6 @@
           {
             "type": "interview",
             "text": "Lulus ujian dan / atau temu duga yang ditetapkan."
-          },
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
           }
         ]
       }
@@ -1481,9 +1283,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": null,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [
         "#",
         "Baru"
@@ -1496,7 +1296,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -1523,19 +1322,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Lulus ujian dan / atau temu duga yang ditetapkan.",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Lulus ujian dan / atau temu duga yang ditetapkan."
         ],
         "requirements": [
           {
@@ -1561,10 +1354,6 @@
           {
             "type": "interview",
             "text": "Lulus ujian dan / atau temu duga yang ditetapkan."
-          },
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
           }
         ]
       }
@@ -1576,9 +1365,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": null,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [
         "#",
         "Baru"
@@ -1591,7 +1378,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -1618,19 +1404,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Lulus ujian dan / atau temu duga yang ditetapkan.",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Lulus ujian dan / atau temu duga yang ditetapkan."
         ],
         "requirements": [
           {
@@ -1656,10 +1436,6 @@
           {
             "type": "interview",
             "text": "Lulus ujian dan / atau temu duga yang ditetapkan."
-          },
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
           }
         ]
       }
@@ -1671,9 +1447,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": null,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [
         "#",
         "Baru"
@@ -1689,7 +1463,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -1716,19 +1489,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Lulus ujian dan / atau temu duga yang ditetapkan.",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Lulus ujian dan / atau temu duga yang ditetapkan."
         ],
         "requirements": [
           {
@@ -1754,10 +1521,6 @@
           {
             "type": "interview",
             "text": "Lulus ujian dan / atau temu duga yang ditetapkan."
-          },
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
           }
         ]
       }
@@ -1769,9 +1532,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": null,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [
         "#",
         "Baru"
@@ -1784,7 +1545,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -1811,19 +1571,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Lulus ujian dan / atau temu duga yang ditetapkan.",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Lulus ujian dan / atau temu duga yang ditetapkan."
         ],
         "requirements": [
           {
@@ -1849,10 +1603,6 @@
           {
             "type": "interview",
             "text": "Lulus ujian dan / atau temu duga yang ditetapkan."
-          },
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
           }
         ]
       }
@@ -1864,9 +1614,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": null,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [
         "#",
         "Baru"
@@ -1879,7 +1627,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -1906,19 +1653,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Lulus ujian dan / atau temu duga yang ditetapkan.",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Lulus ujian dan / atau temu duga yang ditetapkan."
         ],
         "requirements": [
           {
@@ -1944,10 +1685,6 @@
           {
             "type": "interview",
             "text": "Lulus ujian dan / atau temu duga yang ditetapkan."
-          },
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
           }
         ]
       }
@@ -1959,9 +1696,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 77.07,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "business_finance",
       "secondary_fields": [
@@ -1974,7 +1709,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -2001,20 +1735,14 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Pendidikan Islam / Tasawwur Islam / Pendidikan Al-quran Dan Al-sunnah / Pendidikan Syari'ah Islamiah / Turath Al-quran Dan Al-sunnah / Turath Dirasat Islamiah / Usul Al-din / Al-syariah / Manahij Al-'ulum Al-islamiah",
           "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Bahasa Arab / Bahasa Arab Tinggi / Turath Bahasa Arab / Al-lughah Al-arabiah Al-mu'asirah / Al-adab Wa Al-balaghah",
-          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -2070,12 +1798,7 @@
             "text": "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -2085,9 +1808,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 71.33,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "comm_media_design",
       "secondary_fields": [],
@@ -2096,7 +1817,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -2123,18 +1843,12 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -2156,12 +1870,7 @@
             "text": "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -2171,9 +1880,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 66.69,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [
         "#"
       ],
@@ -2187,7 +1894,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -2214,20 +1920,14 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred A- dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred B dalam mata pelajaran Bahasa Melayu.",
           "Mendapat sekurang-kurangnya Gred C dalam mana-mana LIMA (5) mata pelajaran",
-          "Lulus ujian dan / atau temu duga yang ditetapkan.",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Lulus ujian dan / atau temu duga yang ditetapkan."
         ],
         "requirements": [
           {
@@ -2254,10 +1954,6 @@
           {
             "type": "interview",
             "text": "Lulus ujian dan / atau temu duga yang ditetapkan."
-          },
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
           }
         ]
       }
@@ -2269,9 +1965,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 64.87,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "comm_media_design",
       "secondary_fields": [],
@@ -2281,7 +1975,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -2308,19 +2001,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C+ dalam mata pelajaran Bahasa Melayu.",
           "Mendapat sekurang-kurangnya Gred B dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -2348,12 +2035,7 @@
             "text": "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -2363,9 +2045,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 69.9,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "computing_data",
       "secondary_fields": [
@@ -2377,7 +2057,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -2404,18 +2083,12 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -2437,12 +2110,7 @@
             "text": "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -2452,9 +2120,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 71.99,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "computing_data",
       "secondary_fields": [
@@ -2465,7 +2131,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -2492,18 +2157,12 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -2525,12 +2184,7 @@
             "text": "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -2540,9 +2194,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 75.17,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "business_finance",
       "secondary_fields": [],
@@ -2552,7 +2204,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -2579,18 +2230,12 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -2612,12 +2257,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -2627,9 +2267,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 63.14,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "business_finance",
       "secondary_fields": [],
@@ -2639,7 +2277,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -2666,18 +2303,12 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -2699,12 +2330,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -2714,9 +2340,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 74.56,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "business_finance",
       "secondary_fields": [
@@ -2728,7 +2352,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -2755,18 +2378,12 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred B dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -2788,12 +2405,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -2803,9 +2415,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 71.22,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "business_finance",
       "secondary_fields": [],
@@ -2815,7 +2425,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -2842,18 +2451,12 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -2875,12 +2478,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -2890,9 +2488,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 65.21,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "business_finance",
       "secondary_fields": [],
@@ -2902,7 +2498,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -2929,18 +2524,12 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -2962,12 +2551,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -2977,9 +2561,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 66.37,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "business_finance",
       "secondary_fields": [
@@ -2990,7 +2572,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -3017,18 +2598,12 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -3050,12 +2625,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -3065,9 +2635,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 72.79,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "business_finance",
       "secondary_fields": [
@@ -3079,7 +2647,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -3106,20 +2673,14 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Pendidikan Islam / Tasawwur Islam / Pendidikan Al-quran Dan Al-sunnah / Pendidikan Syari'ah Islamiah / Turath Al-quran Dan Al-sunnah / Turath Dirasat Islamiah / Usul Al-din / Al-syariah / Manahij Al-'ulum Al-islamiah",
           "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Bahasa Arab / Bahasa Arab Tinggi / Turath Bahasa Arab / Al-lughah Al-arabiah Al-mu'asirah / Al-adab Wa Al-balaghah",
-          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -3175,12 +2736,7 @@
             "text": "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -3190,9 +2746,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 81.9,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "business_finance",
       "secondary_fields": [],
@@ -3202,7 +2756,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -3229,18 +2782,12 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred B dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -3262,12 +2809,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -3277,9 +2819,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 74.14,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "business_finance",
       "secondary_fields": [
@@ -3291,7 +2831,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -3318,18 +2857,12 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -3351,12 +2884,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -3366,9 +2894,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 78.03,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "business_finance",
       "secondary_fields": [],
@@ -3378,7 +2904,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -3405,18 +2930,12 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -3438,12 +2957,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -3453,9 +2967,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 68.83,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "business_finance",
       "secondary_fields": [
@@ -3466,7 +2978,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -3493,18 +3004,12 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -3526,12 +3031,7 @@
             "text": "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -3542,8 +3042,7 @@
       "year": "2026",
       "merit": 78.0,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "health_applied_sci",
@@ -3554,7 +3053,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -3581,19 +3079,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Kimia / Biologi / Sains / Sains Tambahan / Fizik / Sains Rumah Tangga / Reka Cipta / Sains Sukan / Akuakultur & Haiwan Rekreasi / Pertanian",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Kimia / Biologi / Sains / Sains Tambahan / Fizik / Sains Rumah Tangga / Reka Cipta / Sains Sukan / Akuakultur & Haiwan Rekreasi / Pertanian"
         ],
         "requirements": [
           {
@@ -3635,12 +3127,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Kimia / Biologi / Sains / Sains Tambahan / Fizik / Sains Rumah Tangga / Reka Cipta / Sains Sukan / Akuakultur & Haiwan Rekreasi / Pertanian"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -3651,8 +3138,7 @@
       "year": "2026",
       "merit": 68.49,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "health_applied_sci",
@@ -3663,7 +3149,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -3690,20 +3175,14 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred B dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Kimia.",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Biologi / Fizik",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -3743,12 +3222,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -3759,8 +3233,7 @@
       "year": "2026",
       "merit": 68.74,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "computing_data",
@@ -3770,7 +3243,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -3797,20 +3269,14 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Matematik.",
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Matematik Tambahan.",
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred C dalam mana-mana SATU (1) mata pelajaran selain diatas",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam mana-mana SATU (1) mata pelajaran selain diatas"
         ],
         "requirements": [
           {
@@ -3839,12 +3305,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam mana-mana SATU (1) mata pelajaran selain diatas"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -3855,8 +3316,7 @@
       "year": "2026",
       "merit": 69.97,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "computing_data",
@@ -3866,7 +3326,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -3893,20 +3352,14 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Matematik.",
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik Tambahan • Fizik • Kimia • Biologi • Sains Tambahan • Sains • Sains Komputer • Pengajian Kejuruteraan Mekanikal • Pengajian Kejuruteraan Elektrik & Elektronik • Pengajian Kejuruteraan Awam • Reka Cipta • Lukisan Kejuruteraan • Ekonomi • Pengajian Keusahawanan • Perniagaan • Prinsip Perakaunan",
-          "Mendapat sekurang-kurangnya Gred C dalam mana-mana DUA (2) mata pelajaran yang belum diambil kira",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam mana-mana DUA (2) mata pelajaran yang belum diambil kira"
         ],
         "requirements": [
           {
@@ -3985,12 +3438,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam mana-mana DUA (2) mata pelajaran yang belum diambil kira"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -4001,8 +3449,7 @@
       "year": "2026",
       "merit": 74.12,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "computing_data",
@@ -4014,7 +3461,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -4041,20 +3487,14 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Matematik.",
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Matematik Tambahan.",
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred C dalam mana-mana SATU (1) mata pelajaran selain diatas",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam mana-mana SATU (1) mata pelajaran selain diatas"
         ],
         "requirements": [
           {
@@ -4083,12 +3523,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam mana-mana SATU (1) mata pelajaran selain diatas"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -4099,8 +3534,7 @@
       "year": "2026",
       "merit": 76.71,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "computing_data",
@@ -4111,7 +3545,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -4138,20 +3571,14 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Matematik.",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik Tambahan / Fizik / Kimia / Biologi / Sains Tambahan / Sains / Sains Komputer / Grafik Komunikasi Teknikal / Reka Cipta / Pengajian Kejuruteraan Awam / Pengajian Kejuruteraan Elektrik & Elektronik / Pengajian Kejuruteraan Mekanikal / Lukisan Kejuruteraan / Reka Bentuk Grafik / Produksi Multimedia",
-          "Mendapat sekurang-kurangnya Gred C dalam mana-mana DUA (2) mata pelajaran yang belum diambil kira",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam mana-mana DUA (2) mata pelajaran yang belum diambil kira"
         ],
         "requirements": [
           {
@@ -4199,12 +3626,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam mana-mana DUA (2) mata pelajaran yang belum diambil kira"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -4215,8 +3637,7 @@
       "year": "2026",
       "merit": 70.07,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "engineering_built",
@@ -4227,7 +3648,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -4254,12 +3674,7 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
@@ -4267,8 +3682,7 @@
           "Mendapat sekurang-kurangnya Gred D dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred D dalam mata pelajaran Matematik Tambahan.",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Pengajian Kejuruteraan Awam / Sains / Kimia / Reka Cipta / Pengajian Kejuruteraan Mekanikal / Asas Kelestarian / Lukisan Kejuruteraan / Sains Sukan / Fizik / Pertanian / Pengajian Kejuruteraan Elektrik & Elektronik / Sains Tambahan / Grafik Komunikasi Teknikal / Sains Komputer / Biologi",
-          "Mendapat sekurang-kurangnya Gred D dalam DUA (2) mata pelajaran berikut : Asas Kelestarian • Biologi • Fizik • Kimia • Grafik Komunikasi Teknikal • Lukisan Kejuruteraan • Pengajian Kejuruteraan Awam • Pengajian Kejuruteraan Elektrik & Elektronik • Pengajian Kejuruteraan Mekanikal • Pertanian • Reka Cipta • Sains Komputer • Sains Sukan • Sains Tambahan • Sains • Geografi / Prinsip Perakaunan / Ekonomi / Perniagaan / Pengajian Keusahawanan / Pendidikan Seni Visual",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred D dalam DUA (2) mata pelajaran berikut : Asas Kelestarian • Biologi • Fizik • Kimia • Grafik Komunikasi Teknikal • Lukisan Kejuruteraan • Pengajian Kejuruteraan Awam • Pengajian Kejuruteraan Elektrik & Elektronik • Pengajian Kejuruteraan Mekanikal • Pertanian • Reka Cipta • Sains Komputer • Sains Sukan • Sains Tambahan • Sains • Geografi / Prinsip Perakaunan / Ekonomi / Perniagaan / Pengajian Keusahawanan / Pendidikan Seni Visual"
         ],
         "requirements": [
           {
@@ -4376,12 +3790,7 @@
             "text": "Mendapat sekurang-kurangnya Gred D dalam DUA (2) mata pelajaran berikut : Asas Kelestarian • Biologi • Fizik • Kimia • Grafik Komunikasi Teknikal • Lukisan Kejuruteraan • Pengajian Kejuruteraan Awam • Pengajian Kejuruteraan Elektrik & Elektronik • Pengajian Kejuruteraan Mekanikal • Pertanian • Reka Cipta • Sains Komputer • Sains Sukan • Sains Tambahan • Sains • Geografi / Prinsip Perakaunan / Ekonomi / Perniagaan / Pengajian Keusahawanan / Pendidikan Seni Visual"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -4392,8 +3801,7 @@
       "year": "2026",
       "merit": 68.38,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "engineering_built",
@@ -4404,7 +3812,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -4431,12 +3838,7 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
@@ -4444,8 +3846,7 @@
           "Mendapat sekurang-kurangnya Gred D dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred D dalam mata pelajaran Matematik Tambahan.",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Sains Komputer / Biologi / Pengajian Kejuruteraan Awam / Sains / Kimia / Reka Cipta / Pengajian Kejuruteraan Mekanikal / Lukisan Kejuruteraan / Asas Kelestarian / Sains Sukan / Fizik / Pertanian / Pengajian Kejuruteraan Elektrik & Elektronik / Grafik Komunikasi Teknikal / Sains Tambahan",
-          "Mendapat sekurang-kurangnya Gred D dalam DUA (2) mata pelajaran berikut : Asas Kelestarian • Biologi • Fizik • Kimia • Grafik Komunikasi Teknikal • Lukisan Kejuruteraan • Pengajian Kejuruteraan Awam • Pengajian Kejuruteraan Elektrik & Elektronik • Pengajian Kejuruteraan Mekanikal • Pertanian • Reka Cipta • Sains Komputer • Sains Sukan • Sains Tambahan • Sains • Geografi / Prinsip Perakaunan / Ekonomi / Perniagaan / Pengajian Keusahawanan / Pendidikan Seni Visual",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred D dalam DUA (2) mata pelajaran berikut : Asas Kelestarian • Biologi • Fizik • Kimia • Grafik Komunikasi Teknikal • Lukisan Kejuruteraan • Pengajian Kejuruteraan Awam • Pengajian Kejuruteraan Elektrik & Elektronik • Pengajian Kejuruteraan Mekanikal • Pertanian • Reka Cipta • Sains Komputer • Sains Sukan • Sains Tambahan • Sains • Geografi / Prinsip Perakaunan / Ekonomi / Perniagaan / Pengajian Keusahawanan / Pendidikan Seni Visual"
         ],
         "requirements": [
           {
@@ -4553,12 +3954,7 @@
             "text": "Mendapat sekurang-kurangnya Gred D dalam DUA (2) mata pelajaran berikut : Asas Kelestarian • Biologi • Fizik • Kimia • Grafik Komunikasi Teknikal • Lukisan Kejuruteraan • Pengajian Kejuruteraan Awam • Pengajian Kejuruteraan Elektrik & Elektronik • Pengajian Kejuruteraan Mekanikal • Pertanian • Reka Cipta • Sains Komputer • Sains Sukan • Sains Tambahan • Sains • Geografi / Prinsip Perakaunan / Ekonomi / Perniagaan / Pengajian Keusahawanan / Pendidikan Seni Visual"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -4569,8 +3965,7 @@
       "year": "2026",
       "merit": 67.33,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "engineering_built",
@@ -4583,7 +3978,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -4610,12 +4004,7 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
@@ -4623,8 +4012,7 @@
           "Mendapat sekurang-kurangnya Gred D dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred D dalam mata pelajaran Matematik Tambahan.",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Sains / Kimia / Reka Cipta / Pengajian Kejuruteraan Mekanikal / Asas Kelestarian / Lukisan Kejuruteraan / Sains Sukan / Fizik / Pertanian / Pengajian Kejuruteraan Elektrik & Elektronik / Sains Tambahan / Grafik Komunikasi Teknikal / Sains Komputer / Biologi / Pengajian Kejuruteraan Awam",
-          "Mendapat sekurang-kurangnya Gred D dalam DUA (2) mata pelajaran berikut : Asas Kelestarian • Biologi • Fizik • Kimia • Grafik Komunikasi Teknikal • Lukisan Kejuruteraan • Pengajian Kejuruteraan Awam • Pengajian Kejuruteraan Elektrik & Elektronik • Pengajian Kejuruteraan Mekanikal • Pertanian • Reka Cipta • Sains Komputer • Sains Sukan • Sains Tambahan • Sains • Geografi / Prinsip Perakaunan / Ekonomi / Perniagaan / Pengajian Keusahawanan / Pendidikan Seni Visual",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred D dalam DUA (2) mata pelajaran berikut : Asas Kelestarian • Biologi • Fizik • Kimia • Grafik Komunikasi Teknikal • Lukisan Kejuruteraan • Pengajian Kejuruteraan Awam • Pengajian Kejuruteraan Elektrik & Elektronik • Pengajian Kejuruteraan Mekanikal • Pertanian • Reka Cipta • Sains Komputer • Sains Sukan • Sains Tambahan • Sains • Geografi / Prinsip Perakaunan / Ekonomi / Perniagaan / Pengajian Keusahawanan / Pendidikan Seni Visual"
         ],
         "requirements": [
           {
@@ -4732,12 +4120,7 @@
             "text": "Mendapat sekurang-kurangnya Gred D dalam DUA (2) mata pelajaran berikut : Asas Kelestarian • Biologi • Fizik • Kimia • Grafik Komunikasi Teknikal • Lukisan Kejuruteraan • Pengajian Kejuruteraan Awam • Pengajian Kejuruteraan Elektrik & Elektronik • Pengajian Kejuruteraan Mekanikal • Pertanian • Reka Cipta • Sains Komputer • Sains Sukan • Sains Tambahan • Sains • Geografi / Prinsip Perakaunan / Ekonomi / Perniagaan / Pengajian Keusahawanan / Pendidikan Seni Visual"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -4748,8 +4131,7 @@
       "year": "2026",
       "merit": 75.58,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "engineering_built",
@@ -4762,7 +4144,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -4789,12 +4170,7 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
@@ -4802,8 +4178,7 @@
           "Mendapat sekurang-kurangnya Gred D dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred D dalam mata pelajaran Matematik Tambahan.",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Pertanian / Pengajian Kejuruteraan Elektrik & Elektronik / Sains Tambahan / Grafik Komunikasi Teknikal / Sains Komputer / Biologi / Pengajian Kejuruteraan Awam / Sains / Kimia / Reka Cipta / Pengajian Kejuruteraan Mekanikal / Asas Kelestarian / Lukisan Kejuruteraan / Sains Sukan / Fizik",
-          "Mendapat sekurang-kurangnya Gred D dalam DUA (2) mata pelajaran berikut : Asas Kelestarian • Biologi • Fizik • Kimia • Grafik Komunikasi Teknikal • Lukisan Kejuruteraan • Pengajian Kejuruteraan Awam • Pengajian Kejuruteraan Elektrik & Elektronik • Pengajian Kejuruteraan Mekanikal • Pertanian • Reka Cipta • Sains Komputer • Sains Sukan • Sains Tambahan • Sains • Geografi / Prinsip Perakaunan / Ekonomi / Perniagaan / Pengajian Keusahawanan / Pendidikan Seni Visual",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred D dalam DUA (2) mata pelajaran berikut : Asas Kelestarian • Biologi • Fizik • Kimia • Grafik Komunikasi Teknikal • Lukisan Kejuruteraan • Pengajian Kejuruteraan Awam • Pengajian Kejuruteraan Elektrik & Elektronik • Pengajian Kejuruteraan Mekanikal • Pertanian • Reka Cipta • Sains Komputer • Sains Sukan • Sains Tambahan • Sains • Geografi / Prinsip Perakaunan / Ekonomi / Perniagaan / Pengajian Keusahawanan / Pendidikan Seni Visual"
         ],
         "requirements": [
           {
@@ -4911,12 +4286,7 @@
             "text": "Mendapat sekurang-kurangnya Gred D dalam DUA (2) mata pelajaran berikut : Asas Kelestarian • Biologi • Fizik • Kimia • Grafik Komunikasi Teknikal • Lukisan Kejuruteraan • Pengajian Kejuruteraan Awam • Pengajian Kejuruteraan Elektrik & Elektronik • Pengajian Kejuruteraan Mekanikal • Pertanian • Reka Cipta • Sains Komputer • Sains Sukan • Sains Tambahan • Sains • Geografi / Prinsip Perakaunan / Ekonomi / Perniagaan / Pengajian Keusahawanan / Pendidikan Seni Visual"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -4927,8 +4297,7 @@
       "year": "2026",
       "merit": 68.41,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "engineering_built",
@@ -4941,7 +4310,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -4968,20 +4336,14 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Kimia.",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Fizik / Biologi / Sains / Sains Komputer / Reka Cipta / Lukisan Kejuruteraan / Ekonomi / Perniagaan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Fizik / Biologi / Sains / Sains Komputer / Reka Cipta / Lukisan Kejuruteraan / Ekonomi / Perniagaan"
         ],
         "requirements": [
           {
@@ -5027,12 +4389,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Fizik / Biologi / Sains / Sains Komputer / Reka Cipta / Lukisan Kejuruteraan / Ekonomi / Perniagaan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -5043,8 +4400,7 @@
       "year": "2026",
       "merit": 58.52,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "engineering_built",
@@ -5055,7 +4411,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -5082,19 +4437,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Fizik / Kimia / Biologi / Sains Tambahan / Sains",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Fizik / Kimia / Biologi / Sains Tambahan / Sains"
         ],
         "requirements": [
           {
@@ -5131,12 +4480,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Fizik / Kimia / Biologi / Sains Tambahan / Sains"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -5147,8 +4491,7 @@
       "year": "2026",
       "merit": 64.56,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "engineering_built",
@@ -5161,7 +4504,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -5188,19 +4530,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Fizik / Kimia / Biologi / Sains Tambahan / Sains",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Fizik / Kimia / Biologi / Sains Tambahan / Sains"
         ],
         "requirements": [
           {
@@ -5237,12 +4573,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Fizik / Kimia / Biologi / Sains Tambahan / Sains"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -5253,8 +4584,7 @@
       "year": "2026",
       "merit": 68.13,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "engineering_built",
@@ -5265,7 +4595,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -5292,12 +4621,7 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
@@ -5305,8 +4629,7 @@
           "Mendapat sekurang-kurangnya Gred D dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred D dalam mata pelajaran Matematik Tambahan.",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Pertanian / Pengajian Kejuruteraan Elektrik & Elektronik / Sains Tambahan / Grafik Komunikasi Teknikal / Sains Komputer / Biologi / Pengajian Kejuruteraan Awam / Sains / Kimia / Reka Cipta / Pengajian Kejuruteraan Mekanikal / Asas Kelestarian / Lukisan Kejuruteraan / Sains Sukan / Fizik",
-          "Mendapat sekurang-kurangnya Gred D dalam DUA (2) mata pelajaran berikut : Geografi / Prinsip Perakaunan / Ekonomi / Perniagaan / Pengajian Keusahawanan / Pendidikan Seni Visual • Asas Kelestarian • Biologi • Fizik • Kimia • Grafik Komunikasi Teknikal • Lukisan Kejuruteraan • Pengajian Kejuruteraan Awam • Pengajian Kejuruteraan Elektrik & Elektronik • Pengajian Kejuruteraan Mekanikal • Pertanian • Reka Cipta • Sains Komputer • Sains Sukan • Sains Tambahan • Sains",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred D dalam DUA (2) mata pelajaran berikut : Geografi / Prinsip Perakaunan / Ekonomi / Perniagaan / Pengajian Keusahawanan / Pendidikan Seni Visual • Asas Kelestarian • Biologi • Fizik • Kimia • Grafik Komunikasi Teknikal • Lukisan Kejuruteraan • Pengajian Kejuruteraan Awam • Pengajian Kejuruteraan Elektrik & Elektronik • Pengajian Kejuruteraan Mekanikal • Pertanian • Reka Cipta • Sains Komputer • Sains Sukan • Sains Tambahan • Sains"
         ],
         "requirements": [
           {
@@ -5414,12 +4737,7 @@
             "text": "Mendapat sekurang-kurangnya Gred D dalam DUA (2) mata pelajaran berikut : Geografi / Prinsip Perakaunan / Ekonomi / Perniagaan / Pengajian Keusahawanan / Pendidikan Seni Visual • Asas Kelestarian • Biologi • Fizik • Kimia • Grafik Komunikasi Teknikal • Lukisan Kejuruteraan • Pengajian Kejuruteraan Awam • Pengajian Kejuruteraan Elektrik & Elektronik • Pengajian Kejuruteraan Mekanikal • Pertanian • Reka Cipta • Sains Komputer • Sains Sukan • Sains Tambahan • Sains"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -5430,8 +4748,7 @@
       "year": "2026",
       "merit": 76.46,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "agri_food",
@@ -5444,7 +4761,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -5471,19 +4787,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Kimia / Biologi / Fizik / Pemprosesan Makanan / Sains / Sains Tambahan / Pertanian / Sains Komputer / Tanaman Makanan / Katering Dan Penyajian / Akuakultur & Haiwan Rekreasi",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Kimia / Biologi / Fizik / Pemprosesan Makanan / Sains / Sains Tambahan / Pertanian / Sains Komputer / Tanaman Makanan / Katering Dan Penyajian / Akuakultur & Haiwan Rekreasi"
         ],
         "requirements": [
           {
@@ -5526,12 +4836,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Kimia / Biologi / Fizik / Pemprosesan Makanan / Sains / Sains Tambahan / Pertanian / Sains Komputer / Tanaman Makanan / Katering Dan Penyajian / Akuakultur & Haiwan Rekreasi"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -5542,8 +4847,7 @@
       "year": "2026",
       "merit": 57.56,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "engineering_built",
@@ -5556,7 +4860,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -5583,19 +4886,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Fizik / Kimia / Biologi / Sains / Sains Tambahan / Teknologi Kejuruteraan / Asas Kelestarian / Pengajian Kejuruteraan Mekanikal / Pengajian Kejuruteraan Elektrik & Elektronik / Rekaan Dan Jahitan Pakaian / Pengajian Kejuruteraan Awam / Grafik Komunikasi Teknikal",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Fizik / Kimia / Biologi / Sains / Sains Tambahan / Teknologi Kejuruteraan / Asas Kelestarian / Pengajian Kejuruteraan Mekanikal / Pengajian Kejuruteraan Elektrik & Elektronik / Rekaan Dan Jahitan Pakaian / Pengajian Kejuruteraan Awam / Grafik Komunikasi Teknikal"
         ],
         "requirements": [
           {
@@ -5639,12 +4936,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Fizik / Kimia / Biologi / Sains / Sains Tambahan / Teknologi Kejuruteraan / Asas Kelestarian / Pengajian Kejuruteraan Mekanikal / Pengajian Kejuruteraan Elektrik & Elektronik / Rekaan Dan Jahitan Pakaian / Pengajian Kejuruteraan Awam / Grafik Komunikasi Teknikal"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -5655,8 +4947,7 @@
       "year": "2026",
       "merit": 47.38,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "engineering_built",
@@ -5668,7 +4959,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -5695,19 +4985,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan / Sains",
-          "Mendapat sekurang-kurangnya Gred E dalam DUA (2) mata pelajaran berikut : Kimia / Biologi / Fizik / Sains Tambahan / Grafik Komunikasi Teknikal / Asas Kelestarian / Pertanian / Sains Rumah Tangga / Reka Cipta / Sains Komputer / Sains Sukan / Pengajian Kejuruteraan Awam / Pengajian Kejuruteraan Mekanikal / Pengajian Kejuruteraan Elektrik & Elektronik / Lukisan Kejuruteraan / Pembuatan Perabot / Hiasan Dalaman Asas / Reka Bentuk Grafik",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred E dalam DUA (2) mata pelajaran berikut : Kimia / Biologi / Fizik / Sains Tambahan / Grafik Komunikasi Teknikal / Asas Kelestarian / Pertanian / Sains Rumah Tangga / Reka Cipta / Sains Komputer / Sains Sukan / Pengajian Kejuruteraan Awam / Pengajian Kejuruteraan Mekanikal / Pengajian Kejuruteraan Elektrik & Elektronik / Lukisan Kejuruteraan / Pembuatan Perabot / Hiasan Dalaman Asas / Reka Bentuk Grafik"
         ],
         "requirements": [
           {
@@ -5758,12 +5042,7 @@
             "text": "Mendapat sekurang-kurangnya Gred E dalam DUA (2) mata pelajaran berikut : Kimia / Biologi / Fizik / Sains Tambahan / Grafik Komunikasi Teknikal / Asas Kelestarian / Pertanian / Sains Rumah Tangga / Reka Cipta / Sains Komputer / Sains Sukan / Pengajian Kejuruteraan Awam / Pengajian Kejuruteraan Mekanikal / Pengajian Kejuruteraan Elektrik & Elektronik / Lukisan Kejuruteraan / Pembuatan Perabot / Hiasan Dalaman Asas / Reka Bentuk Grafik"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -5774,8 +5053,7 @@
       "year": "2026",
       "merit": 60.0,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "health_applied_sci",
@@ -5788,7 +5066,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -5815,19 +5092,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Pengajian Kejuruteraan Mekanikal / Fizik / Kimia / Biologi / Sains / Sains Tambahan / Asas Kelestarian / Reka Cipta / Pengajian Kejuruteraan Awam / Pengajian Kejuruteraan Elektrik & Elektronik / Lukisan Kejuruteraan / Kerja Paip Domestik / Pembinaan Domestik / Pembuatan Perabot / Pendawaian Domestik / Menservis Automobil / Kimpalan Arka Dan Gas / Menservis Motosikal / Menservis Peralatan Penyejukan & Penyamanan Udara / Menservis Peralatan Elektrik Domestik",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Pengajian Kejuruteraan Mekanikal / Fizik / Kimia / Biologi / Sains / Sains Tambahan / Asas Kelestarian / Reka Cipta / Pengajian Kejuruteraan Awam / Pengajian Kejuruteraan Elektrik & Elektronik / Lukisan Kejuruteraan / Kerja Paip Domestik / Pembinaan Domestik / Pembuatan Perabot / Pendawaian Domestik / Menservis Automobil / Kimpalan Arka Dan Gas / Menservis Motosikal / Menservis Peralatan Penyejukan & Penyamanan Udara / Menservis Peralatan Elektrik Domestik"
         ],
         "requirements": [
           {
@@ -5879,12 +5150,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Pengajian Kejuruteraan Mekanikal / Fizik / Kimia / Biologi / Sains / Sains Tambahan / Asas Kelestarian / Reka Cipta / Pengajian Kejuruteraan Awam / Pengajian Kejuruteraan Elektrik & Elektronik / Lukisan Kejuruteraan / Kerja Paip Domestik / Pembinaan Domestik / Pembuatan Perabot / Pendawaian Domestik / Menservis Automobil / Kimpalan Arka Dan Gas / Menservis Motosikal / Menservis Peralatan Penyejukan & Penyamanan Udara / Menservis Peralatan Elektrik Domestik"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -5895,8 +5161,7 @@
       "year": "2026",
       "merit": 56.59,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "engineering_built",
@@ -5909,7 +5174,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -5936,20 +5200,14 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Fizik / Biologi / Sains Komputer / Reka Cipta / Lukisan Kejuruteraan / Pengajian Kejuruteraan Mekanikal / Ekonomi / Perniagaan",
-          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Kimia / Sains",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Kimia / Sains"
         ],
         "requirements": [
           {
@@ -6001,12 +5259,7 @@
             "text": "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Kimia / Sains"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -6017,8 +5270,7 @@
       "year": "2026",
       "merit": 72.39,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "health_applied_sci",
@@ -6028,7 +5280,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -6055,19 +5306,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Biologi / Fizik / Kimia / Sains / Sains Tambahan / Pertanian / Sains Rumah Tangga / Reka Cipta / Sains Sukan / Pengajian Kejuruteraan Mekanikal / Pengajian Kejuruteraan Elektrik & Elektronik / Akuakultur & Haiwan Rekreasi / Pendawaian Domestik / Landskap Dan Nurseri / Perniagaan / Pengajian Keusahawanan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Biologi / Fizik / Kimia / Sains / Sains Tambahan / Pertanian / Sains Rumah Tangga / Reka Cipta / Sains Sukan / Pengajian Kejuruteraan Mekanikal / Pengajian Kejuruteraan Elektrik & Elektronik / Akuakultur & Haiwan Rekreasi / Pendawaian Domestik / Landskap Dan Nurseri / Perniagaan / Pengajian Keusahawanan"
         ],
         "requirements": [
           {
@@ -6115,12 +5360,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Biologi / Fizik / Kimia / Sains / Sains Tambahan / Pertanian / Sains Rumah Tangga / Reka Cipta / Sains Sukan / Pengajian Kejuruteraan Mekanikal / Pengajian Kejuruteraan Elektrik & Elektronik / Akuakultur & Haiwan Rekreasi / Pendawaian Domestik / Landskap Dan Nurseri / Perniagaan / Pengajian Keusahawanan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -6131,8 +5371,7 @@
       "year": "2026",
       "merit": 67.66,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [
         "#"
@@ -6147,7 +5386,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -6174,19 +5412,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
           "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Bahasa Inggeris.",
-          "Lulus ujian dan / atau temu duga yang ditetapkan.",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Lulus ujian dan / atau temu duga yang ditetapkan."
         ],
         "requirements": [
           {
@@ -6212,10 +5444,6 @@
           {
             "type": "interview",
             "text": "Lulus ujian dan / atau temu duga yang ditetapkan."
-          },
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
           }
         ]
       }
@@ -6228,8 +5456,7 @@
       "year": "2026",
       "merit": 64.24,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "engineering_built",
@@ -6242,7 +5469,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -6269,19 +5495,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Fizik / Kimia / Biologi / Sains Tambahan / Sains",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Fizik / Kimia / Biologi / Sains Tambahan / Sains"
         ],
         "requirements": [
           {
@@ -6318,12 +5538,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Fizik / Kimia / Biologi / Sains Tambahan / Sains"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -6334,8 +5549,7 @@
       "year": "2026",
       "merit": 65.63,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [
         "#"
@@ -6348,7 +5562,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -6375,20 +5588,14 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
           "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Fizik / Kimia / Biologi / Sains Tambahan / Sains",
-          "Lulus ujian dan / atau temu duga yang ditetapkan.",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Lulus ujian dan / atau temu duga yang ditetapkan."
         ],
         "requirements": [
           {
@@ -6429,10 +5636,6 @@
           {
             "type": "interview",
             "text": "Lulus ujian dan / atau temu duga yang ditetapkan."
-          },
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
           }
         ]
       }
@@ -6445,8 +5648,7 @@
       "year": "2026",
       "merit": 61.35,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "engineering_built",
@@ -6459,7 +5661,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -6486,12 +5687,7 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
@@ -6499,8 +5695,7 @@
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Fizik / Kimia / Biologi / Sains",
           "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred C dalam mana-mana SATU (1) mata pelajaran yang belum diambil kira",
-          "Mendapat sekurang-kurangnya Gred E dalam mana-mana SATU (1) mata pelajaran. mata pelajaran yang belum diambil kira",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred E dalam mana-mana SATU (1) mata pelajaran. mata pelajaran yang belum diambil kira"
         ],
         "requirements": [
           {
@@ -6544,12 +5739,7 @@
             "text": "Mendapat sekurang-kurangnya Gred E dalam mana-mana SATU (1) mata pelajaran. mata pelajaran yang belum diambil kira"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -6560,8 +5750,7 @@
       "year": "2026",
       "merit": 69.66,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "computing_data",
@@ -6574,7 +5763,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -6601,19 +5789,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Matematik.",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Fizik / Kimia / Biologi / Sains Tambahan / Sains",
-          "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Bahasa Inggeris.",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Bahasa Inggeris."
         ],
         "requirements": [
           {
@@ -6644,12 +5826,7 @@
             "text": "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Bahasa Inggeris."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -6660,8 +5837,7 @@
       "year": "2026",
       "merit": 58.58,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "engineering_built",
@@ -6672,7 +5848,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -6699,19 +5874,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Fizik / Kimia / Sains Tambahan / Sains / Asas Kelestarian",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Fizik / Kimia / Sains Tambahan / Sains / Asas Kelestarian"
         ],
         "requirements": [
           {
@@ -6748,12 +5917,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Fizik / Kimia / Sains Tambahan / Sains / Asas Kelestarian"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -6764,8 +5928,7 @@
       "year": "2026",
       "merit": 53.38,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "agri_food",
@@ -6775,7 +5938,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -6802,19 +5964,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred E dalam DUA (2) mata pelajaran berikut : Fizik • Kimia • Biologi • Sains • Akuakultur & Haiwan Rekreasi",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred E dalam DUA (2) mata pelajaran berikut : Fizik • Kimia • Biologi • Sains • Akuakultur & Haiwan Rekreasi"
         ],
         "requirements": [
           {
@@ -6859,12 +6015,7 @@
             "text": "Mendapat sekurang-kurangnya Gred E dalam DUA (2) mata pelajaran berikut : Fizik • Kimia • Biologi • Sains • Akuakultur & Haiwan Rekreasi"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -6875,8 +6026,7 @@
       "year": "2026",
       "merit": 55.96,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "agri_food",
@@ -6889,7 +6039,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -6916,19 +6065,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred E dalam DUA (2) mata pelajaran berikut : Sains • Asas Kelestarian • Kejenteraan Ladang • Hortikultur Hiasan Dan Landskap • Pengeluaran Tanaman • Landskap Dan Nurseri • Akuakultur & Haiwan Rekreasi • Tanaman Makanan • Pertanian • Sains Pertanian • Sains Tambahan • Biologi • Kimia • Fizik • Pengurusan Ladang",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred E dalam DUA (2) mata pelajaran berikut : Sains • Asas Kelestarian • Kejenteraan Ladang • Hortikultur Hiasan Dan Landskap • Pengeluaran Tanaman • Landskap Dan Nurseri • Akuakultur & Haiwan Rekreasi • Tanaman Makanan • Pertanian • Sains Pertanian • Sains Tambahan • Biologi • Kimia • Fizik • Pengurusan Ladang"
         ],
         "requirements": [
           {
@@ -7003,12 +6146,7 @@
             "text": "Mendapat sekurang-kurangnya Gred E dalam DUA (2) mata pelajaran berikut : Sains • Asas Kelestarian • Kejenteraan Ladang • Hortikultur Hiasan Dan Landskap • Pengeluaran Tanaman • Landskap Dan Nurseri • Akuakultur & Haiwan Rekreasi • Tanaman Makanan • Pertanian • Sains Pertanian • Sains Tambahan • Biologi • Kimia • Fizik • Pengurusan Ladang"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -7019,8 +6157,7 @@
       "year": "2026",
       "merit": 53.82,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "agri_food",
@@ -7033,7 +6170,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -7060,20 +6196,14 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Kimia.",
-          "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Biologi.",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Biologi."
         ],
         "requirements": [
           {
@@ -7107,12 +6237,7 @@
             "text": "Mendapat sekurang-kurangnya Gred E dalam mata pelajaran Biologi."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -7123,8 +6248,7 @@
       "year": "2026",
       "merit": 60.89,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "agri_food",
@@ -7137,7 +6261,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -7164,19 +6287,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred E dalam DUA (2) mata pelajaran berikut : Pengajian Keusahawanan • Kimia • Biologi • Sains Tambahan • Sains Pertanian • Pertanian • Tanaman Makanan • Akuakultur & Haiwan Rekreasi • Landskap Dan Nurseri • Pengeluaran Tanaman • Hortikultur Hiasan Dan Landskap • Kejenteraan Ladang • Pengurusan Ladang • Asas Kelestarian • Sains • Ekonomi • Perniagaan • Fizik",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred E dalam DUA (2) mata pelajaran berikut : Pengajian Keusahawanan • Kimia • Biologi • Sains Tambahan • Sains Pertanian • Pertanian • Tanaman Makanan • Akuakultur & Haiwan Rekreasi • Landskap Dan Nurseri • Pengeluaran Tanaman • Hortikultur Hiasan Dan Landskap • Kejenteraan Ladang • Pengurusan Ladang • Asas Kelestarian • Sains • Ekonomi • Perniagaan • Fizik"
         ],
         "requirements": [
           {
@@ -7260,12 +6377,7 @@
             "text": "Mendapat sekurang-kurangnya Gred E dalam DUA (2) mata pelajaran berikut : Pengajian Keusahawanan • Kimia • Biologi • Sains Tambahan • Sains Pertanian • Pertanian • Tanaman Makanan • Akuakultur & Haiwan Rekreasi • Landskap Dan Nurseri • Pengeluaran Tanaman • Hortikultur Hiasan Dan Landskap • Kejenteraan Ladang • Pengurusan Ladang • Asas Kelestarian • Sains • Ekonomi • Perniagaan • Fizik"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -7276,8 +6388,7 @@
       "year": "2026",
       "merit": 84.72,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "health_applied_sci",
@@ -7288,7 +6399,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -7315,19 +6425,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred C dalam DUA (2) mata pelajaran berikut : Matematik / Matematik Tambahan • Biologi / Fizik / Kimia / Sains",
-          "Mendapat sekurang-kurangnya Gred C dalam mana-mana SATU (1) mata pelajaran selain diatas",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam mana-mana SATU (1) mata pelajaran selain diatas"
         ],
         "requirements": [
           {
@@ -7362,12 +6466,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam mana-mana SATU (1) mata pelajaran selain diatas"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -7378,8 +6477,7 @@
       "year": "2026",
       "merit": 84.38,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "health_applied_sci",
@@ -7390,7 +6488,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -7417,19 +6514,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred C dalam DUA (2) mata pelajaran berikut : Matematik / Matematik Tambahan • Fizik / Kimia / Biologi / Sains Tambahan / Sains",
-          "Mendapat sekurang-kurangnya Gred C dalam mana-mana SATU (1) mata pelajaran selain diatas",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam mana-mana SATU (1) mata pelajaran selain diatas"
         ],
         "requirements": [
           {
@@ -7465,12 +6556,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam mana-mana SATU (1) mata pelajaran selain diatas"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -7481,8 +6567,7 @@
       "year": "2026",
       "merit": 80.92,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "health_applied_sci",
@@ -7493,7 +6578,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -7520,20 +6604,14 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred B dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Kimia.",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Biologi / Fizik",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -7573,12 +6651,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -7589,8 +6662,7 @@
       "year": "2026",
       "merit": 86.57,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "health_applied_sci",
@@ -7601,7 +6673,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -7628,20 +6699,14 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred B dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Fizik.",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Biologi / Kimia",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -7681,12 +6746,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -7697,8 +6757,7 @@
       "year": "2026",
       "merit": 76.16,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "health_applied_sci",
@@ -7709,7 +6768,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -7736,19 +6794,13 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred B dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Biologi / Fizik",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -7782,12 +6834,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -7798,8 +6845,7 @@
       "year": "2026",
       "merit": 81.21,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "health_applied_sci",
@@ -7810,7 +6856,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -7837,20 +6882,14 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred B dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Biologi.",
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Fizik.",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -7884,12 +6923,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -7900,8 +6934,7 @@
       "year": "2026",
       "merit": 87.26,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "health_applied_sci",
@@ -7912,7 +6945,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -7939,20 +6971,14 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C+ dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
           "Mendapat sekurang-kurangnya Gred C+ dalam mata pelajaran Kimia.",
           "Mendapat sekurang-kurangnya Gred C+ dalam mata pelajaran Biologi.",
-          "Mendapat sekurang-kurangnya Gred B dalam mata pelajaran Bahasa Inggeris.",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred B dalam mata pelajaran Bahasa Inggeris."
         ],
         "requirements": [
           {
@@ -7986,12 +7012,7 @@
             "text": "Mendapat sekurang-kurangnya Gred B dalam mata pelajaran Bahasa Inggeris."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -8001,9 +7022,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 75.09,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "hospitality_tourism",
       "secondary_fields": [],
@@ -8013,7 +7032,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -8040,18 +7058,12 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Matematik.",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Matematik."
         ],
         "requirements": [
           {
@@ -8067,12 +7079,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Matematik."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -8082,9 +7089,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 62.08,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "hospitality_tourism",
       "secondary_fields": [],
@@ -8094,7 +7099,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -8121,18 +7125,12 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -8154,12 +7152,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -8169,9 +7162,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 70.94,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "hospitality_tourism",
       "secondary_fields": [],
@@ -8181,7 +7172,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -8208,18 +7198,12 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -8241,12 +7225,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -8256,9 +7235,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 59.85,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "hospitality_tourism",
       "secondary_fields": [
@@ -8270,7 +7247,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -8297,12 +7273,7 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
@@ -8310,8 +7281,7 @@
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
           "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Sains Tambahan / Sains",
           "ATAU",
-          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Kimia / Biologi / Fizik",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Kimia / Biologi / Fizik"
         ],
         "requirements": [
           {
@@ -8364,12 +7334,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Sains Tambahan / Sains ATAU Mendapat sekurang-kurangnya Gred E dalam SATU (1) mata pelajaran berikut : Kimia / Biologi / Fizik"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -8379,9 +7344,7 @@
       "level": "Diploma",
       "year": "2026",
       "merit": 60.86,
-      "badges": [
-        "Bumiputera"
-      ],
+      "badges": [],
       "markers": [],
       "field": "hospitality_tourism",
       "secondary_fields": [],
@@ -8390,7 +7353,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -8417,18 +7379,12 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -8450,12 +7406,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -8466,8 +7417,7 @@
       "year": "2026",
       "merit": 70.44,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "hospitality_tourism",
@@ -8480,7 +7430,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -8507,18 +7456,12 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -8540,12 +7483,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     },
     {
@@ -8556,8 +7494,7 @@
       "year": "2026",
       "merit": 72.18,
       "badges": [
-        "STEM",
-        "Bumiputera"
+        "STEM"
       ],
       "markers": [],
       "field": "hospitality_tourism",
@@ -8570,7 +7507,6 @@
       ],
       "syarat_am": {
         "raw": [
-          "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad.",
           "Memiliki Sijil Pelajaran Malaysia (SPM) dengan mendapat sekurang-kurangnya :-",
           "Gred C bagi matapelajaran BAHASA MELAYU.",
           "Gred E bagi matapelajaran SEJARAH.",
@@ -8597,18 +7533,12 @@
             "text": "DUA (2) C dalam mana-mana matapelajaran yang belum dikira."
           }
         ],
-        "special_conditions": [
-          {
-            "type": "citizen",
-            "text": "Warganegara Malaysia yang mempunyai No. Kad Pengenalan / My Kad."
-          }
-        ]
+        "special_conditions": []
       },
       "syarat_khas": {
         "raw": [
           "Mendapat sekurang-kurangnya Gred C dalam mata pelajaran Bahasa Inggeris.",
-          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan",
-          "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
+          "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
         ],
         "requirements": [
           {
@@ -8630,12 +7560,7 @@
             "text": "Mendapat sekurang-kurangnya Gred C dalam SATU (1) mata pelajaran berikut : Matematik / Matematik Tambahan"
           }
         ],
-        "special_conditions": [
-          {
-            "type": "bumiputera",
-            "text": "Berketurunan Melayu, Anak Negeri Sabah, Anak Negeri Sarawak dan Orang Asli sahaja."
-          }
-        ]
+        "special_conditions": []
       }
     }
   ]
