@@ -317,7 +317,7 @@ Icons: the inline SVG `<symbol>` set in `templates/index.html` (check, cross, st
 - **Do** alternate full-width bands (white, Mist, black) instead of boxing content in cards.
 - **Do** keep cobalt for pressable things and the current step.
 - **Do** state every status in words beside its colour.
-- **Do** keep UniGuide to academic requirements: the form asks only for grades, working style, career target, stream and co-curricular marks.
+- **Do** keep UniGuide to academic requirements: the form asks only for grades, working style, career target and co-curricular marks.
 - **Do** keep tap targets at least 44px.
 - **Do** use the grade ladder whenever a grade is the blocker.
 - **Do** keep tabular numerals scoped to figures.

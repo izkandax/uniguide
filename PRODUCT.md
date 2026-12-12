@@ -27,7 +27,7 @@ UniGuide shows its reasoning. Every match, rejection and near-miss comes from na
 
 ## Capabilities and Constraints
 - **Scope:** UiTM (IPTA) Diploma programs only. Currently 81 programs.
-- **Inputs:** SPM subject grades (A+ to G, TH), up to 3 working-style traits (analytical, creative/visual, people-oriented, structured/administrative, hands-on/technical), one career target from 8 fields, their SPM stream (aliran, optional), and co-curricular marks (0–10).
+- **Inputs:** SPM subject grades (A+ to G, TH), up to 3 working-style traits (analytical, creative/visual, people-oriented, structured/administrative, hands-on/technical), one career target from 8 fields, and co-curricular marks (0–10).
 - **Outputs:** three groups (Eligible & best-matched, Near-miss, Other / unmet requirements), each program with its fit score, unmet Syarat lines and a full rule trace.
 - **Hard facts to respect:** 19 of the 81 programs require a test or interview. That can only be flagged, not checked. UniGuide evaluates academic requirements only.
 - **Approximations:** estimated merit is an approximation, not the official UPU formula. Program field and trait profiles are expert judgement, not e-Panduan data. e-Panduan's `#` badge has no published legend, so UniGuide shows it as-is.

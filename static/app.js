@@ -12,7 +12,7 @@ const SAMPLE = {
   core: { "Bahasa Melayu": "A-", "Bahasa Inggeris": "B+", "Sejarah": "B", "Matematik": "A" },
   religion: "Pendidikan Islam", religionGrade: "A-",
   electives: [["Matematik Tambahan", "C+"], ["Fizik", "B"], ["Kimia", "C"], ["Biologi", "B+"]],
-  traits: ["analytical", "hands_on"], career: "computing_data", aliran: "STEMA", koko: "7",
+  traits: ["analytical", "hands_on"], career: "computing_data", koko: "7",
 };
 const CHANCE = {
   good: ["Good chance", "Your estimated merit is at or above the average merit of applicants these programs took last time."],
@@ -125,35 +125,11 @@ function buildForm() {
   $$("[data-go]").forEach(b => b.addEventListener("click", () => goTo(b.dataset.go)));
   $$("[data-next]").forEach(b => b.addEventListener("click", () => next(b.dataset.next)));
   // the results toolbar (search, sort, field filter) lives inside the form too; viewing results is not an answer change
-  $("#form").addEventListener("change", (e) => { if (e.composedPath().some(n => n.id === "step-result")) return; if (e.target.name === "trait") traitCap(); aliranHint(); changed(e); });
+  $("#form").addEventListener("change", (e) => { if (e.composedPath().some(n => n.id === "step-result")) return; if (e.target.name === "trait") traitCap(); changed(e); });
   $("#form").addEventListener("input", (e) => { if (e.target.id === "koko") changed(e); });
 }
-// package (pakej) subjects per stream, from the official e-Panduan Kalkulator Merit SPM
-const ALIRAN_HINT = {
-  "": "Optional. Decides which two subjects count as your package subjects in the official merit formula. If you're not sure, UniGuide uses whichever stream scores you highest.",
-  STEMA: "Package subjects: your best two of Biologi, Fizik, Kimia and Matematik Tambahan.",
-  STEMB: "Package subjects: your best two of the STEM A sciences and technical subjects such as Sains Komputer, Sains Tambahan, Reka Cipta or Grafik Komunikasi Teknikal.",
-  STEMC: "Package subject: your best one vocational or technical subject, such as Sains Komputer, Pertanian or a vocational (MPV) subject.",
-  KSI: "Package subjects: your best two language, Islamic studies, arts or humanities subjects, such as Ekonomi, Perniagaan, Prinsip Perakaunan or Pendidikan Seni Visual.",
-};
-function aliranHint() {
-  const v = $("#aliran").value, hint = $("#aliran-hint");
-  hint.textContent = ALIRAN_HINT[v] || ALIRAN_HINT[""];
-  hint.classList.remove("warn");
-  const st = META && META.streams && META.streams[v];
-  if (!st) return;
-  // like the official calculator: warn when the entered subjects can't fill this stream's package
-  const s = readState(), taken = new Set();
-  s.electives.forEach(([sub, g]) => { if (sub && g) taken.add(sub.toLowerCase()); });
-  if (s.religionGrade) taken.add(s.religion.toLowerCase());
-  const have = st.subjects.filter(x => taken.has(x)).length;
-  if (have < st.n) {
-    hint.textContent = `You've entered ${have ? "only " + have : "no"} ${st.label} package ${st.n === 1 ? "subject" : "subjects"}, so ${st.n === 1 ? "it counts" : st.n - have === 1 ? "the missing one counts" : "both count"} as 0 and your merit will be low. If this isn't your stream, pick another or choose "Not sure".`;
-    hint.classList.add("warn");
-  }
-}
 function emptyState() {
-  return { core: {}, religion: RELIGION[0], religionGrade: "", electives: DEFAULT_ELECTIVES.map(s => [s, ""]), traits: [], career: "", aliran: "", koko: "7" };
+  return { core: {}, religion: RELIGION[0], religionGrade: "", electives: DEFAULT_ELECTIVES.map(s => [s, ""]), traits: [], career: "", koko: "7" };
 }
 function readState() {
   const core = {};
@@ -164,7 +140,7 @@ function readState() {
     electives: $$("#electives .grade-row").map(r => [r.querySelector("[data-subject]").value, r.querySelector("[data-grade]").value]),
     traits: $$("input[name=trait]:checked").map(i => i.value),
     career: ($("input[name=career]:checked") || {}).value || "",
-    aliran: $("#aliran").value, koko: $("#koko").value,
+    koko: $("#koko").value,
   };
 }
 function applyState(s) {
@@ -173,7 +149,6 @@ function applyState(s) {
   $("#electives").replaceChildren(...els.map(([sub, g]) => electiveRow(sub, g)));
   $$("input[name=trait]").forEach(i => { i.checked = (s.traits || []).includes(i.value); });
   $$("input[name=career]").forEach(i => { i.checked = i.value === (s.career || ""); });
-  $("#aliran").value = s.aliran || ""; aliranHint();
   $("#koko").value = s.koko ?? "7";
   traitCap(); clearCoreError();
   changed();
@@ -183,7 +158,7 @@ function payload() {
   s.electives.forEach(([sub, g]) => { if (sub && g) grades[sub] = g; });
   Object.entries(s.core).forEach(([sub, g]) => { if (g) grades[sub] = g; });
   if (s.religionGrade) grades[s.religion] = s.religionGrade;
-  return { grades, traits: s.traits, career: s.career || null, kokurikulum: s.koko, stream: s.aliran || null };
+  return { grades, traits: s.traits, career: s.career || null, kokurikulum: s.koko };
 }
 function persist() { try { localStorage.setItem(STORE, JSON.stringify(readState())); } catch (_) {} }
 function restore() {
@@ -472,7 +447,7 @@ function explainEl() {
           el("dt", { text: "+15" }), el("dd", { text: "your estimated merit is at or above its average merit" }),
           el("dt", { text: "−10" }), el("dd", { text: "your estimated merit is more than 10 points below its average" }))),
       el("div", {}, el("h3", { text: "Estimated merit" }),
-        el("p", { text: `Worked out with the official e-Panduan SPM merit formula: BM, BI, Matematik and Sejarah count for 40%, your two stream (aliran) package subjects 30%, your best two other subjects 10%, scaled to 90%, plus co-curricular marks up to 10%. ${LAST.student.stream_chosen ? `UniGuide used the stream you picked (${LAST.student.merit_stream}).` : `You didn't pick a stream, so UniGuide used the one that scores you highest${LAST.student.merit_stream ? ` (${LAST.student.merit_stream})` : ""}. Pick yours on the SPM Result step for an exact figure.`} Chance labels are still a guide.` })),
+        el("p", { text: `Worked out with the official e-Panduan SPM merit formula: BM, BI, Matematik and Sejarah count for 40%, your two stream (aliran) package subjects 30%, your best two other subjects 10%, scaled to 90%, plus co-curricular marks up to 10%. UniGuide works out the merit for each stream (aliran) your subjects fit and uses the highest${LAST.student.merit_stream ? ` (${LAST.student.merit_stream})` : ""}, so it may be a little high if your actual stream scores lower. Chance labels are still a guide.` })),
       el("div", {}, el("h3", { text: "Good chance, competitive, reach" }),
         el("p", { text: "These compare your estimated merit with each program's published average merit. A program's average shows who got in last time; it isn't a cut-off." }))));
 }
